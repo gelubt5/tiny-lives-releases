@@ -47,23 +47,30 @@
    "title": "De unde vin Plugușorul și Sorcova?",
    "date": "2026-11-30",
    "youtube": "https://youtu.be/3eVvh15MJAw"
+  },
+  {
+   "slug": "pizza",
+   "title": "De unde vine pizza?",
+   "date": "2026-11-30",
+   "youtube": "https://youtu.be/w6gE4U0Zb84"
+  },
+  {
+   "slug": "capra",
+   "title": "De unde vin Capra și Ursul?",
+   "date": "2026-11-30",
+   "youtube": "https://youtu.be/D3_O_19hTuk"
   }
  ],
  "avoid": [
   "mamaliga (already made by the Gicu Caras channel we took the style from)",
-  "NO Orthodox/saint feast days (Moș Nicolae, Sf. Andrei, Sânziene, Bobotează, etc.) and no other holidays (Halloween, Valentine's, mărțișor, Dragobete...). The ONLY holidays allowed are Easter (Paște), Christmas (Crăciun) and New Year (Anul Nou) — Gelu, 28.11.2026"
+  "NO episodes about holidays at all and NO customs/traditions tied to any holiday (Christmas, New Year, Easter, saints' days, Halloween, Valentine's, mărțișor...) — Gelu, 30.11.2026. Only everyday food, objects and non-holiday customs."
  ],
  "backlog": [
-  "pizza",
-  "Capra / Ursul de Anul Nou",
   "ciocolata",
-  "Revelionul",
   "cafeaua",
   "artificiile",
   "ceaiul",
-  "ouăle roșii",
   "croissantul",
-  "pasca",
   "ketchupul",
   "cartofii prăjiți",
   "ia românească",
@@ -81,7 +88,6 @@
   "zacusca",
   "periuța de dinți",
   "papanașii",
-  "artificiile de Anul Nou",
   "salata de boeuf",
   "telemeaua",
   "braga",
@@ -154,6 +160,12 @@
    "title": "Romanian Kids Bring a PLOUGH to Your Door on New Year's Eve 🔔 The True Story #shorts",
    "date": "2026-11-30",
    "youtube": "https://youtu.be/HKhjuARb01g"
+  },
+  {
+   "slug": "capra",
+   "title": "A Dancing GOAT and BEARS Bring in the New Year in Romania 🐐 The True Story #shorts",
+   "date": "2026-11-30",
+   "youtube": "https://youtu.be/xzY2nLqMQ1E"
   }
  ],
  "note": "Topics may be Romanian OR international (food, customs, objects from anywhere). Every episode also gets an English Short (shorts/<slug>, see README)."

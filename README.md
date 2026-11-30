@@ -6,10 +6,10 @@ coloured folk clothes; muted painted backgrounds, haze, film grain, vignette; co
 exclamations in Bangers; serif labels/maps in Cinzel). Narrator: casual, warm, jokey ("Da, mă..."),
 real documented facts only, no violence / politics / swearing / sexual content.
 
-## Topic rule (Gelu, 28.11.2026)
-No Orthodox/saint feast days (Moș Nicolae, Sf. Andrei, Sânziene, Bobotează...) and no other holidays
-(Halloween, Valentine's, mărțișor, Dragobete...). The ONLY holidays allowed: Easter, Christmas, New Year.
-Everything else = everyday food, objects and customs.
+## Topic rule (Gelu, 30.11.2026 — replaces the 28.11 rule)
+NO holiday episodes at all: no customs or traditions tied to ANY holiday (Christmas, New Year, Easter,
+saints' days, Halloween, Valentine's, mărțișor, Dragobete...). Only everyday food, objects and
+non-holiday customs (e.g. pizza, coffee, jeans, the fork, the umbrella).
 
 ## Files
 - `engine/` ToonEngine core (Scene, Camera, render) — `silueta.py` the silhouette Figure
