@@ -1,0 +1,20 @@
+{
+ "title": "21 Top Cryptographers Form a Review Group as Rumors Swirl That AI Cracked Encryption",
+ "yt_title": "AI Cracked Encryption? 21 Top Cryptographers Form a Review Group | IT News - AI News",
+ "yt_description": "Rumors say AI labs may have found new ways to break the encryption that protects the internet. Now 21 leading cryptographers, including Dan Boneh and Matthew Green, have formed the Cryptography Incident Review Group (CIRG) to plan how any break would be disclosed. The good news: there is still no public evidence of a practical break of any deployed system.\n\nFull news: https://itnewsainews.xpigeon.net\n\nSources:\n- CyberScoop: https://cyberscoop.com/cryptography-incident-review-group-ai-encryption-rumors/\n- TechTimes: https://www.techtimes.com/articles/331791/20261130/ai-encryption-break-rumors-21-cryptographers-form-review-group-no-stated-authority.htm\n- CyberInsider: https://cyberinsider.com/rsa-2048-break-rumors-cryptographers-review-group/\n- CoinMarketCap Academy: https://coinmarketcap.com/academy/article/cryptographers-form-cirg-review-ai-code-breaking-claims\n\nAnimated presenter, voice and visuals made with AI.\nMore tech & AI news: https://itnewsainews.xpigeon.net\n\n#AI #Cybersecurity #Encryption #Cryptography #TechNews",
+ "yt_tags": [
+  "AI",
+  "cybersecurity",
+  "encryption",
+  "cryptography",
+  "RSA-2048",
+  "CIRG",
+  "Anthropic",
+  "Coinbase",
+  "AI news",
+  "tech news"
+ ],
+ "caption": "21 top cryptographers just formed a review group as rumors swirl that AI labs may be cracking encryption like RSA-2048. 🔐 The calm part: there is still no public evidence of a practical break, and the group wants a disclosure plan ready before any panic. 🤖\n\nOn YouTube: {youtube}\nFull news: https://itnewsainews.xpigeon.net\n\n#AI #Cybersecurity #Encryption #TechNews",
+ "script": "Welcome to IT News, AI News! Twenty-one top cryptographers just formed a review group, as rumors say AI might be cracking encryption. The new team is called the Cryptography Incident Review Group. C, I, R, G, for short. Members include big names like Dan Boneh from Stanford, Matthew Green from Johns Hopkins, and several professors from MIT. Their job? Advise on how to disclose a cryptography break, talk to the people affected, and plan for stronger encryption. So why now? For weeks, rumors have swirled that frontier AI labs found powerful new ways to attack the codes that protect the internet. Some posts even claimed an AI lab cracked twenty forty-eight bit RSA, the lock behind lots of secure websites. Big claim! Elon Musk added fuel, replying that he had heard this from a few people. Then on Sunday, Anthropic engineer Steve Weis shared the group's website on X, and the post passed one point nine million views. Hours later he clarified: it is an independent review group, not an Anthropic group. So, is your bank password in danger? Here is the calm part. There is no public evidence of a practical break of any deployed system. Coinbase said it has seen no specific, actionable information pointing to an immediate practical threat. MIT's Vinod Vaikuntanathan called the rumors partly exaggerated, but urged researchers to prepare backup options. And the group's first statement? Its website still just says: forthcoming. Talk about a cliffhanger! Still, the message is clear. AI is now a serious tool for hunting weak spots in the math that keeps us safe. If a real break ever lands, these experts want the plan ready before the panic. Smart move. Read the full story on itnewsainews dot xpigeon dot net, and see you in the next update!",
+ "article_path": "itnews/2026-11-30-1246-crypto-review-group.json"
+}
