@@ -10,6 +10,8 @@ real documented facts only, no violence / politics / swearing / sexual content.
 NO holiday episodes at all: no customs or traditions tied to ANY holiday (Christmas, New Year, Easter,
 saints' days, Halloween, Valentine's, mărțișor, Dragobete...). Only everyday food, objects and
 non-holiday customs (e.g. pizza, coffee, jeans, the fork, the umbrella).
+Since 30.11.2026: NO Romanian long episodes — only ENGLISH Shorts, mostly INTERNATIONAL topics from many
+countries (Italy, Japan, Mexico, China, India, USA...); Romanian topics only occasionally.
 
 ## Files
 - `engine/` ToonEngine core (Scene, Camera, render) — `silueta.py` the silhouette Figure
