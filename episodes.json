@@ -41,6 +41,12 @@
    "title": "De unde vine calendarul de Advent? 🇷🇴 Povestea adevărată",
    "date": "2026-11-29",
    "youtube": "(queued via Leo, branch povestea-lucrurilor--de-unde-vine-calendarul-de-advent)"
+  },
+  {
+   "slug": "plugusorul",
+   "title": "De unde vin Plugușorul și Sorcova?",
+   "date": "2026-11-30",
+   "youtube": "https://youtu.be/3eVvh15MJAw"
   }
  ],
  "avoid": [
@@ -48,7 +54,6 @@
   "NO Orthodox/saint feast days (Moș Nicolae, Sf. Andrei, Sânziene, Bobotează, etc.) and no other holidays (Halloween, Valentine's, mărțișor, Dragobete...). The ONLY holidays allowed are Easter (Paște), Christmas (Crăciun) and New Year (Anul Nou) — Gelu, 28.11.2026"
  ],
  "backlog": [
-  "Plugușorul și Sorcova",
   "pizza",
   "Capra / Ursul de Anul Nou",
   "ciocolata",
@@ -143,6 +148,12 @@
    "title": "The Advent Calendar Started With Chalk on a Door 🍫 The True Story #shorts",
    "date": "2026-11-29",
    "youtube": "https://youtu.be/skfe8-waZbo"
+  },
+  {
+   "slug": "plugusorul",
+   "title": "Romanian Kids Bring a PLOUGH to Your Door on New Year's Eve 🔔 The True Story #shorts",
+   "date": "2026-11-30",
+   "youtube": "https://youtu.be/HKhjuARb01g"
   }
  ],
  "note": "Topics may be Romanian OR international (food, customs, objects from anywhere). Every episode also gets an English Short (shorts/<slug>, see README)."
