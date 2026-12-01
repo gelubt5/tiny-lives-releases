@@ -1,0 +1,20 @@
+{
+ "title": "Anthropic Delays Training Its Next AI Model as Amodei Calls for a Speed Limit on AI",
+ "yt_title": "Anthropic Hits Pause: Next AI Model Delayed 6+ Weeks as Amodei Calls for an AI Speed Limit",
+ "yt_description": "Anthropic just hit the brakes on its own next frontier AI model. CEO Dario Amodei says pretraining is delayed by at least six weeks, from November to January, to lock down model-weight security and improve alignment, and he is calling for mandatory testing, embedded evaluators and a 60 to 90 day \"speed limit\" on AI improving itself.\n\nFull news: https://itnewsainews.xpigeon.net\n\nSources:\n- TechCrunch: https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/\n- AP via PBS NewsHour: https://www.pbs.org/newshour/nation/anthropic-delays-the-training-of-its-latest-ai-model-over-safety-concerns\n\nAnimated presenter, voice and visuals made with AI.\nMore tech & AI news: https://itnewsainews.xpigeon.net\n\n#AI #Anthropic #AISafety #Claude #TechNews",
+ "yt_tags": [
+  "Anthropic",
+  "Dario Amodei",
+  "AI safety",
+  "Claude",
+  "AI news",
+  "AI regulation",
+  "frontier AI",
+  "AI alignment",
+  "METR",
+  "tech news"
+ ],
+ "caption": "Anthropic just pushed back training its next big AI model by at least six weeks to tighten security and alignment, and CEO Dario Amodei wants laws that put a speed limit on AI improving itself. 🛑🤖 Smart safety move or clever positioning?\nOn YouTube: {youtube}\nFull news: https://itnewsainews.xpigeon.net\n#AI #Anthropic #AISafety #TechNews",
+ "script": "Welcome to IT News, AI News! Anthropic just hit the brakes on its own next big AI model. In an essay of more than four thousand words, CEO Dario Amodei says pretraining is pushed back by at least six weeks. The big training run was planned for November. Now it moves to January. Why? To tighten security around the model's weights, and to improve its alignment. Basically: lock the vault, then teach the robot some manners. Amodei says no specific hack or incident triggered the pause. More than one hundred technical staff were moved from pretraining, reinforcement learning and inference to safety and security work. They are fixing vulnerabilities, restricting compute clusters, and cleaning up training data. And if safety progress is not good enough by January, the delay could get even longer. Smaller internal research keeps running, so Anthropic can make up some of the lost time. Some, not all. But the essay is also a call for laws. Amodei wants mandatory testing by government agencies, or by third parties they license. He also wants independent evaluators sitting inside AI companies, with employee-like access. And he wants a speed limit on AI improving itself: a sixty to ninety day wait before a much stronger model helps build the next one. Anthropic is trying a mini version first: a two week wait. Amodei admits that is a lot shorter. Why the worry? Research group METR says Anthropic's progress nearly doubled in a year, mostly thanks to using its own AI. And Wall Street? Anthropic's stock jumped almost sixteen percent on Monday. Slowing down paid off fast! Safety brake, or smart move? Read the full story on itnewsainews dot xpigeon dot net!",
+ "article_path": "itnews/2026-12-01-0539-anthropic-training-delay.json"
+}
