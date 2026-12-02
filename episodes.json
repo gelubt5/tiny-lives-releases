@@ -89,6 +89,22 @@
    "youtube": "https://youtu.be/sTs_b9K1lDI",
    "format": "short_en",
    "country": "Austria/France"
+  },
+  {
+   "slug": "ketchupul",
+   "title": "Ketchup Was Once Made From FISH?! 🍅 Where Does Ketchup Come From? #shorts",
+   "date": "2026-12-02",
+   "youtube": "https://youtu.be/QCkahvwYG68",
+   "format": "short_en",
+   "country": "China/UK/USA"
+  },
+  {
+   "slug": "cartofii-prajiti",
+   "title": "Are French Fries Really French? 🍟 Where Do Fries Come From? #shorts",
+   "date": "2026-12-02",
+   "youtube": "scheduled 2026-12-03 00:22 (Romania), Leo item 660",
+   "format": "short_en",
+   "country": "France/Belgium"
   }
  ],
  "avoid": [
@@ -97,8 +113,6 @@
   "artificiile (fireworks — too tied to New Year, skipped 02.12.2026)"
  ],
  "backlog": [
-  "ketchupul",
-  "cartofii prăjiți",
   "înghețata",
   "hamburgerul",
   "sandvișul",
@@ -231,6 +245,18 @@
    "title": "The Croissant Isn't French?! 🥐 Where Does the Croissant Come From? #shorts",
    "date": "2026-12-02",
    "youtube": "https://youtu.be/sTs_b9K1lDI"
+  },
+  {
+   "slug": "ketchupul",
+   "title": "Ketchup Was Once Made From FISH?! 🍅 Where Does Ketchup Come From? #shorts",
+   "date": "2026-12-02",
+   "youtube": "https://youtu.be/QCkahvwYG68"
+  },
+  {
+   "slug": "cartofii-prajiti",
+   "title": "Are French Fries Really French? 🍟 Where Do Fries Come From? #shorts",
+   "date": "2026-12-02",
+   "youtube": "scheduled 2026-12-03 00:22 (Romania), Leo item 660"
   }
  ],
  "note": "Shorts in ENGLISH only (no Romanian long episodes since 30.11.2026). Prefer INTERNATIONAL topics from many countries (Gelu, 30.11.2026); Romanian topics only occasionally. No holiday topics."
