@@ -1,0 +1,22 @@
+{
+ "title": "AI Finds an 18-Year-Old Firmware Flaw That Can Bypass Secure Boot",
+ "yt_title": "AI Found an 18-Year-Old Bug That Can Bypass Secure Boot | IT News",
+ "yt_description": "An 18-year-old critical flaw in EDK II, the open-source firmware most hardware makers build on, was found by AI – first by Google's Gemini-based review pipeline, then independently by an unreleased Anthropic research model. Rated 9.5/10, the PXE network-boot bug (CVE-2026-97631) can crash machines at boot and, in Google's lab, bypass Secure Boot. Here's how it works and what to do.\n\nFull news: https://itnewsainews.xpigeon.net\n\nSources:\n- The Hacker News: https://thehackernews.com/2026/12/google-and-anthropic-ai-found-18-year.html\n- Unite.AI: https://www.unite.ai/anthropic-model-finds-18-year-old-pre-boot-firmware-flaw/\n\nAnimated presenter, voice and visuals made with AI.\nMore tech & AI news: https://itnewsainews.xpigeon.net\n\n#cybersecurity #AI #firmware #SecureBoot #Anthropic #Google #technews",
+ "yt_tags": [
+  "AI",
+  "cybersecurity",
+  "firmware",
+  "UEFI",
+  "EDK II",
+  "Secure Boot",
+  "CVE-2026-97631",
+  "Anthropic",
+  "Google Gemini",
+  "PXE",
+  "tech news",
+  "AI news"
+ ],
+ "caption": "An AI just caught a firmware bug that hid for 18 years! 🐞 Google's Gemini pipeline and an unreleased Anthropic model both found a critical EDK II network-boot flaw (9.5/10) that can even get past Secure Boot – and patches will take months to reach many machines. 🔒\nOn YouTube: {youtube}\nFull news: https://itnewsainews.xpigeon.net\n#cybersecurity #AI #firmware #technews",
+ "script": "Welcome to IT News, AI News! Today, artificial intelligence caught a computer bug that hid for eighteen years! Meet a critical flaw in EDK two, the open-source firmware base that most hardware makers build on. Firmware is the code that wakes your computer up, before Windows or Linux even start. The bug hides in the network boot code, called P X E, where a machine loads its system over the network. And it is old. The broken math dates back to April two thousand eight. Eighteen years! It survived maintainer reviews, security audits and fuzzing. Nobody spotted it. Then, in May, Google's firmware team found it, with a review pipeline built on Gemini models. And in early September, an unreleased Anthropic research model found the very same flaw, working from the code alone. The A I did not stop there. It also wrote the fix, unit tests and detection rules, and human researchers checked them. So how does the attack work? During the few seconds of network boot, an attacker sends oversized error messages. They overflow a tiny box of five hundred and four bytes in memory. At minimum, the machine simply fails to boot. Worse! In Google's lab, a test exploit got past Secure Boot and started an unsigned system. Yikes! The severity score? Nine point five out of ten. The fix landed in EDK two on October fifteenth, and HPE, Supermicro and Amazon Linux shipped updates. But many machines still wait for firmware, and that can take months. Until then, switch off network boot if you do not need it, and keep provisioning networks isolated. Machines that boot from their own disk are not exposed this way. A I bug hunters are getting scary good. Read the full story on itnewsainews dot xpigeon dot net!",
+ "article_path": "itnews/2026-12-02-1845-ai-firmware-flaw.json"
+}
