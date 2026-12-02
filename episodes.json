@@ -73,16 +73,30 @@
    "date": "2026-12-01",
    "youtube": "(scheduled 2026-12-01 12:27 RO, Leo item 605)",
    "format": "short_en"
+  },
+  {
+   "slug": "ceaiul",
+   "title": "Tea Was Discovered by ACCIDENT? 🍵 Where Does Tea Come From? #shorts",
+   "date": "2026-12-02",
+   "youtube": "https://youtu.be/A1__ocr9PZ0",
+   "format": "short_en",
+   "country": "China"
+  },
+  {
+   "slug": "croissantul",
+   "title": "The Croissant Isn't French?! 🥐 Where Does the Croissant Come From? #shorts",
+   "date": "2026-12-02",
+   "youtube": "https://youtu.be/sTs_b9K1lDI",
+   "format": "short_en",
+   "country": "Austria/France"
   }
  ],
  "avoid": [
   "mamaliga (already made by the Gicu Caras channel we took the style from)",
-  "NO episodes about holidays at all and NO customs/traditions tied to any holiday (Christmas, New Year, Easter, saints' days, Halloween, Valentine's, mărțișor...) — Gelu, 30.11.2026. Only everyday food, objects and non-holiday customs."
+  "NO episodes about holidays at all and NO customs/traditions tied to any holiday (Christmas, New Year, Easter, saints' days, Halloween, Valentine's, mărțișor...) — Gelu, 30.11.2026. Only everyday food, objects and non-holiday customs.",
+  "artificiile (fireworks — too tied to New Year, skipped 02.12.2026)"
  ],
  "backlog": [
-  "artificiile",
-  "ceaiul",
-  "croissantul",
   "ketchupul",
   "cartofii prăjiți",
   "înghețata",
@@ -205,6 +219,18 @@
    "title": "Was Coffee Discovered by Dancing GOATS? ☕ The True Story #shorts",
    "date": "2026-12-01",
    "youtube": "(scheduled 2026-12-01 12:27 RO, Leo item 605)"
+  },
+  {
+   "slug": "ceaiul",
+   "title": "Tea Was Discovered by ACCIDENT? 🍵 Where Does Tea Come From? #shorts",
+   "date": "2026-12-02",
+   "youtube": "https://youtu.be/A1__ocr9PZ0"
+  },
+  {
+   "slug": "croissantul",
+   "title": "The Croissant Isn't French?! 🥐 Where Does the Croissant Come From? #shorts",
+   "date": "2026-12-02",
+   "youtube": "https://youtu.be/sTs_b9K1lDI"
   }
  ],
  "note": "Shorts in ENGLISH only (no Romanian long episodes since 30.11.2026). Prefer INTERNATIONAL topics from many countries (Gelu, 30.11.2026); Romanian topics only occasionally. No holiday topics."
