@@ -1,0 +1,20 @@
+{
+ "title": "Amazon Releases Ergo, a 1.1-Trillion-Parameter Open-Weight AI Model Built for Speed",
+ "yt_title": "Amazon's New Open AI Model Ergo Hits 2,200 Tokens a Second | AI News",
+ "yt_description": "Amazon just released Ergo, its first in-house open-weight AI model: 1.1 trillion parameters, built for AI agents and coding, and companies can download it and run it on their own machines. On Amazon Bedrock with Trainium3 chips it produces 400+ tokens per second, and about 2,200 in turbo mode. Is it the smartest model? Not quite, but Amazon is betting on speed, cost and privacy.\n\nFull news: https://itnewsainews.xpigeon.net\n\nSources:\n- TechCrunch: https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/\n- ITPro: https://itpro.com/it-infrastructure/live/aws-re-invent-2026-all-the-news-updates-and-announcements-from-the-day-one-keynote\n\nAnimated presenter, voice and visuals made with AI.\nMore tech & AI news: https://itnewsainews.xpigeon.net\n\n#AI #Amazon #AWS #OpenSource #TechNews",
+ "yt_tags": [
+  "Amazon Ergo",
+  "AWS",
+  "open-weight model",
+  "AI news",
+  "re:Invent 2026",
+  "Trainium3",
+  "AI agents",
+  "Amazon Bedrock",
+  "tech news",
+  "LLM"
+ ],
+ "caption": "Amazon just released Ergo, its first open-weight AI model: 1.1 trillion parameters, built for agents and coding, and up to about 2,200 tokens per second in turbo mode. Companies can download it and run it on their own machines. ⚡🤖\nOn YouTube: {youtube}\nFull news: https://itnewsainews.xpigeon.net\n#AI #Amazon #AWS #TechNews",
+ "script": "Welcome to IT News, AI News! Amazon just dropped a giant A I model, and anyone can download it! It's called Ergo, and it's Amazon's very first open-weight model, built in house. Open weight means companies can grab the model and run it on their own computers. And it is huge: one point one trillion parameters. That's a lot of tiny knobs! Amazon built it for long jobs, the kind A I agents do, and it's already tuned for writing code. Now the fun part: speed. On Amazon's Bedrock cloud, Ergo spits out more than four hundred tokens every second. Flip on turbo mode, and it hits about two thousand two hundred tokens a second. Roughly five times faster! An Amazon chip boss called that, quote, an insane speed. Hard to argue! The trick? Amazon designed the model together with its own Trainium chips, instead of squeezing it in later. The team built it in about half a year, after chips and A I research were put under one leader. So why give it away? Amazon says customers want two things: private prompts, and control over costs. Run Ergo yourself, and your company's data, what techies call context exhaust, stays at home. But is it the smartest model out there? Not quite. Reports say it still trails the top closed models. Amazon's pitch is different: faster and cheaper per task, right next to Claude and GPT on its own cloud. Critics say the privacy angle is also very good marketing for the cloud giants. Both things can be true! So, a speedy new open giant joins the race. Read the full story on itnewsainews dot xpigeon dot net!",
+ "article_path": "itnews/2026-12-02-1710-amazon-ergo.json"
+}
