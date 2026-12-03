@@ -1,0 +1,22 @@
+{
+ "title": "8 Tech Giants Back U.S. Call to Switch to Post-Quantum Encryption as AI Gets Better at Code-Breaking",
+ "yt_title": "8 Tech Giants Warn: Switch to Post-Quantum Encryption NOW as AI Gets Better at Math",
+ "yt_description": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle just backed a U.S. government call (NSA, CISA and the National Cyber Director) to move to post-quantum cryptography \"as soon as possible\", warning that frontier AI models are getting better at the hard math behind today's encryption. The agencies say there is no immediate, widespread threat yet, but bitcoin still slid more than 5% to about $56,000.\n\nFull news: https://itnewsainews.xpigeon.net\n\nSources:\n- Euronews: https://www.euronews.com/2026/12/03/big-tech-backs-us-call-for-post-quantum-cryptography-as-soon-as-possible-amid-ai-driven-cy\n- Reuters via Investing.com: https://www.investing.com/news/stock-market-news/crypto-prices-sink-as-us-tech-companies-sound-quantumsecurity-alarm-5063609\n- NBC News: https://www.nbcnews.com/tech/tech-news/tech-giants-statement-upgrade-encryption-ai-advances-anthropic-nsa-rcna612556\n\nAnimated presenter, voice and visuals made with AI.\nMore tech & AI news: https://itnewsainews.xpigeon.net\n\n#AI #Cybersecurity #Encryption #PostQuantum #TechNews",
+ "yt_tags": [
+  "post-quantum cryptography",
+  "encryption",
+  "AI news",
+  "cybersecurity",
+  "NSA",
+  "CISA",
+  "NIST",
+  "bitcoin",
+  "tech news",
+  "Anthropic",
+  "OpenAI",
+  "Google"
+ ],
+ "caption": "Eight rival tech giants, from Apple and Google to OpenAI and Anthropic, just agreed on one thing: the internet's locks need upgrading to post-quantum encryption ASAP, because AI is getting better at the math behind them. No immediate threat yet, but bitcoin still dropped 5%. 🔐⚠️\n\nOn YouTube: {youtube}\nFull news: https://itnewsainews.xpigeon.net\n\n#Cybersecurity #AI #Encryption #TechNews",
+ "script": "Welcome to IT News, AI News! Eight of the biggest names in tech just pulled the same fire alarm, and it's about the secret math behind your passwords. Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle all signed one joint statement. Rivals holding hands. Rare! They back a fresh call from the U.S. government: switch to post-quantum cryptography, as soon as possible. The call came from the N.S.A., the cyber agency CISA, and the National Cyber Director, all together. Why now? The agencies warn that frontier AI models are getting better at the hard math that protects today's encryption. That math guards your bank app, your messages, and basically every little padlock icon in your browser. Post-quantum cryptography is a newer kind of lock, built to survive attacks from super powerful quantum computers. The standards already exist. They come from NIST, the U.S. standards lab, and the government wants everyone to adopt them. Finance, energy, healthcare, telecom and tech are all on the to-do list. Big list. Big to-do. Now, the calm part: the agencies say today's AI models do not pose an immediate, widespread threat to encryption. And no deadline was given. Just: as soon as possible. Which, in IT language, means yesterday. Still, crypto traders got nervous. Bitcoin dropped more than five percent, to about fifty six thousand dollars. Ether fell by a similar amount, to around fifteen hundred and sixty eight dollars. Ouch. Earlier this week, Anthropic reported a finding that could touch even post-quantum crypto, but it says the practical impact is small. One crypto expert pointed out that nobody has publicly revealed what the AI labs actually found. Mystery mode: on. The push builds on an executive order President Trump signed in June, to guard against advanced attacks on cryptography. Full story, with all the sources, is on itnewsainews dot xpigeon dot net. Update your locks, and see you next time!",
+ "article_path": "itnews/2026-12-03-0945-pqc-encryption-call.json"
+}
