@@ -102,9 +102,25 @@
    "slug": "cartofii-prajiti",
    "title": "Are French Fries Really French? 🍟 Where Do Fries Come From? #shorts",
    "date": "2026-12-02",
-   "youtube": "scheduled 2026-12-03 00:22 (Romania), Leo item 660",
+   "youtube": "https://youtu.be/5TBI_yyX4as",
    "format": "short_en",
    "country": "France/Belgium"
+  },
+  {
+   "slug": "inghetata",
+   "title": "Ice Cream Is 2,000+ Years Old?! 🍨 Who Really Invented Ice Cream? #shorts",
+   "date": "2026-12-03",
+   "youtube": "https://youtu.be/RpVY6XNM3Pg",
+   "format": "short_en",
+   "country": "Persia/China/Italy/USA"
+  },
+  {
+   "slug": "hamburgerul",
+   "title": "There's NO Ham in a Hamburger?! 🍔 Where Do Burgers Come From? #shorts",
+   "date": "2026-12-03",
+   "youtube": "scheduled 2026-12-03 12:25 (Romania), Leo item 673",
+   "format": "short_en",
+   "country": "Germany/USA"
   }
  ],
  "avoid": [
@@ -113,8 +129,6 @@
   "artificiile (fireworks — too tied to New Year, skipped 02.12.2026)"
  ],
  "backlog": [
-  "înghețata",
-  "hamburgerul",
   "sandvișul",
   "popcornul",
   "guma de mestecat",
@@ -256,7 +270,19 @@
    "slug": "cartofii-prajiti",
    "title": "Are French Fries Really French? 🍟 Where Do Fries Come From? #shorts",
    "date": "2026-12-02",
-   "youtube": "scheduled 2026-12-03 00:22 (Romania), Leo item 660"
+   "youtube": "https://youtu.be/5TBI_yyX4as"
+  },
+  {
+   "slug": "inghetata",
+   "title": "Ice Cream Is 2,000+ Years Old?! 🍨 Who Really Invented Ice Cream? #shorts",
+   "date": "2026-12-03",
+   "youtube": "https://youtu.be/RpVY6XNM3Pg"
+  },
+  {
+   "slug": "hamburgerul",
+   "title": "There's NO Ham in a Hamburger?! 🍔 Where Do Burgers Come From? #shorts",
+   "date": "2026-12-03",
+   "youtube": "scheduled 2026-12-03 12:25 (Romania), Leo item 673"
   }
  ],
  "note": "Shorts in ENGLISH only (no Romanian long episodes since 30.11.2026). Prefer INTERNATIONAL topics from many countries (Gelu, 30.11.2026); Romanian topics only occasionally. No holiday topics."
