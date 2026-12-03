@@ -1,0 +1,20 @@
+{
+  "title": "Google Gemini 4 Live: Voice AI That Answers in 0.39 Seconds",
+  "yt_title": "Google Gemini 4 Live: 3x Faster Voice AI + Live Translate in 70+ Languages",
+  "yt_description": "Google just made Gemini talk a lot faster. Gemini 4 Live starts answering in about 0.39 seconds, more than three times faster than before, and costs roughly 2 cents a minute. Gemini 4 Live Translate brings live speech translation in 70+ languages to Google Translate on Android and iPhone.\n\nFull news: https://itnewsainews.xpigeon.net\n\nSources:\n- VentureBeat: https://venturebeat.com/technology/google-unveils-gemini-4-live-and-live-translate-undercutting-elevenlabs-and-flagship-openai-voice-models-by-3x\n- The Decoder: https://the-decoder.com/google-launches-real-time-audio-models-gemini-4-live-and-gemini-4-live-translate/\n- The Rundown AI: https://therundown.ai/news/google-gemini-4-live-translate-voice-rollout\n\nAnimated presenter, voice and visuals made with AI.\nMore tech & AI news: https://itnewsainews.xpigeon.net\n\n#Gemini #GoogleAI #VoiceAI #AINews #TechNews",
+  "yt_tags": [
+    "Gemini 4 Live",
+    "Google Gemini",
+    "Gemini Live Translate",
+    "voice AI",
+    "Google DeepMind",
+    "AI translation",
+    "Google Translate",
+    "AI news",
+    "tech news",
+    "IT News AI News"
+  ],
+  "caption": "Google's new Gemini 4 Live starts talking in just 0.39 seconds – more than 3x faster than before – and costs about 2 cents a minute. Plus, Gemini 4 Live Translate brings live translation in 70+ languages to Google Translate. 🎙️🌍\nOn YouTube: {youtube}\nFull news: https://itnewsainews.xpigeon.net\n#Gemini #GoogleAI #VoiceAI #AINews",
+  "script": "Welcome to IT News, AI News! Google just taught Gemini to talk a lot faster, and to translate while you listen. On December second, Google DeepMind launched two new real-time voice models: Gemini 4 Live, and Gemini 4 Live Translate. First, speed. Gemini 4 Live starts answering in about zero point three nine seconds. The older Gemini 3.8 Live needed about one point one eight seconds. That is more than three times faster. Blink, and it is already talking! It can also keep chatting with you while its tools are still working in the background. No more awkward silence. And here is the spooky part: point it at a camera or a screen, and it can speak up by itself when something changes. One early tester is using that to alert blind and low-vision users about new details in their camera view. Now, translation. Gemini 4 Live Translate covers more than seventy languages, and it works with any headphones. Google says it now starts translating in about one point eight seconds, down from three point two. But not every number went down. Once a conversation is flowing, the delay actually grew, from four seconds to about four point eight. On an independent voice agent test, Gemini 4 Live scored seventy nine point six percent. Good, but only fourth place. Phonic one point one leads with eighty seven. Where Google really swings is price. Audio in costs three dollars per million tokens, audio out twelve. That is roughly two cents a minute. VentureBeat says that undercuts flagship voice models from OpenAI and ElevenLabs by about three times. Ouch, wallets! You can use it today in the Gemini app, and Live Translate is rolling out in Google Translate on Android and iPhone. Developers get a preview in Google AI Studio, with more than two thousand voices. Google's AI glasses get both models from December tenth. Every audio stream carries a hidden SynthID watermark, so AI voices can be spotted later. Want all the numbers and details? Read the full story on itnewsainews dot xpigeon dot net. See you next time!",
+  "article_path": "itnews/2026-12-03-1845-gemini-4-live.json"
+}
