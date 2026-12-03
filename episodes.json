@@ -121,6 +121,14 @@
    "youtube": "scheduled 2026-12-03 12:25 (Romania), Leo item 673",
    "format": "short_en",
    "country": "Germany/USA"
+  },
+  {
+   "slug": "sandvisul",
+   "title": "Was the Sandwich Invented at a CARD TABLE? 🥪 Where Do Sandwiches Come From? #shorts",
+   "date": "2026-12-03",
+   "youtube": "https://youtu.be/kIbwKRQeVXM",
+   "format": "short_en",
+   "country": "England"
   }
  ],
  "avoid": [
@@ -129,7 +137,6 @@
   "artificiile (fireworks — too tied to New Year, skipped 02.12.2026)"
  ],
  "backlog": [
-  "sandvișul",
   "popcornul",
   "guma de mestecat",
   "blugii",
@@ -283,6 +290,12 @@
    "title": "There's NO Ham in a Hamburger?! 🍔 Where Do Burgers Come From? #shorts",
    "date": "2026-12-03",
    "youtube": "scheduled 2026-12-03 12:25 (Romania), Leo item 673"
+  },
+  {
+   "slug": "sandvisul",
+   "title": "Was the Sandwich Invented at a CARD TABLE? 🥪 Where Do Sandwiches Come From? #shorts",
+   "date": "2026-12-03",
+   "youtube": "https://youtu.be/kIbwKRQeVXM"
   }
  ],
  "note": "Shorts in ENGLISH only (no Romanian long episodes since 30.11.2026). Prefer INTERNATIONAL topics from many countries (Gelu, 30.11.2026); Romanian topics only occasionally. No holiday topics."
