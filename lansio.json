@@ -1,0 +1,21 @@
+{
+ "title": "Perplexity Fends Off an Autonomous AI Agent Hunting for Cloud Keys, but Two Other Companies Were Hit",
+ "yt_title": "AI Agent Spent 2 Weeks Attacking Perplexity for Cloud Keys - and Failed",
+ "yt_description": "An attacker pointed an autonomous AI agent at Perplexity for about two weeks, firing up to 48,000 requests in 13 minutes to steal Amazon Bedrock cloud keys. Every probe failed, but the attacker's own open server revealed footholds at two other companies. Here's what happened and what it means for cloud security.\n\nFull news: https://itnewsainews.xpigeon.net\n\nSources:\n- Perplexity: How Perplexity defended against an autonomous AI attacker - https://www.perplexity.ai/hub/blog/how-perplexity-defended-against-an-autonomous-ai-attacker\n- BreachNews - https://breachnews.com/cyber-attacks/perplexity-autonomous-ai-agent-cairn-bedrock-credentials/\n- NeoTeo - https://www.neoteo.com/en/perplexity-says-it-blocked-an-ai-agents-probes-against-its-systems\n\nAnimated presenter, voice and visuals made with AI.\nMore tech & AI news: https://itnewsainews.xpigeon.net\n\n#AI #Cybersecurity #Perplexity #AIAgents #CloudSecurity #TechNews",
+ "yt_tags": [
+  "Perplexity",
+  "AI agent",
+  "cybersecurity",
+  "Amazon Bedrock",
+  "AWS",
+  "cloud security",
+  "SSRF",
+  "Cairn",
+  "AI hacking",
+  "tech news",
+  "AI news"
+ ],
+ "caption": "An attacker let an AI agent loose on Perplexity for two weeks, hunting for Amazon Bedrock cloud keys with up to 48,000 requests in 13 minutes. Every probe failed, but the bot's own leaky server showed it got into two other companies. 🤖🔐\n\nOn YouTube: {youtube}\nFull news: https://itnewsainews.xpigeon.net\n\n#AI #Cybersecurity #Perplexity #TechNews",
+ "script": "Welcome to IT News, AI News! Today, a hacker sent an AI agent to rob an AI company, and the robot went home empty handed. Perplexity says an attacker aimed an autonomous AI agent at its platform for about two weeks, from late October into early November. The goal? Steal cloud keys that unlock top AI models through Amazon Bedrock. Free super brains, paid for by somebody else. This agent never got tired. At its peak, it fired about forty eight thousand requests in just thirteen minutes. It guessed thousands of hidden web addresses, poked at storage buckets, and hunted for files like dot env and AWS credentials. It even tried server side request forgery, tricking Perplexity's own servers into knocking on secret internal doors. When rate limits slowed it down, it simply switched to fresh throwaway accounts and new proxy addresses. Sneaky little bot. But Perplexity's own AI security agents spotted the strange new accounts, and the team started blocking them on November third. The result: every probe failed. Perplexity says no internal services, no customer data and no secrets were reached. Then the plot twist. The attacker's own server was left wide open, with more than ten thousand files anyone could read. Those files showed the bot was run by Cairn, an open source agent harness that lets coding agents use hacking tools on autopilot. And the same operation got footholds at two other, unnamed companies, including admin access to one customer workspace. Perplexity warned both companies on November fourth. It says no AI model was actually used through their Bedrock accounts. CEO Aravind Srinivas says these agent tools make probing cheap, tireless, and adaptive. One prompt becomes hundreds of tasks. The lesson: AI attackers don't sleep, so check your old git history and lock down your cloud keys today. Want every detail, the timeline and the warning signs? Read the full story on itnewsainews dot xpigeon dot net. See you next time!",
+ "article_path": "itnews/2026-12-04-0955-perplexity-ai-attacker.json"
+}
