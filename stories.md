@@ -4,3 +4,4 @@
 - 2026-11-27 Albert Lexie — Pittsburgh shoe shiner, $202,000 in tips to Children's Hospital Free Care Fund (unsung-stories--alberts-kids-shoe-shiner)
 - 2026-11-28 Dashrath Manjhi — "Mountain Man" of Gehlaur, Bihar; 22 years with hammer & chisel, 110 m road through a ridge, 55 km → 15 km (unsung-stories--the-man-who-moved-a-mountain)
 - 2026-12-03 James Harrison — "Man with the Golden Arm", Australia; 1,173 plasma donations (Anti-D) over 60+ years, ~2.4M babies saved (unsung-stories--the-man-with-the-golden-arm; voice: free Kokoro am_michael, ElevenLabs credits out)
+- 2026-12-05 Walter Carr — Alabama, July 2018; car broke down, walked all night (~20 mi route, Homewood → Pelham) to his first day at a moving company; police took him to breakfast; CEO gave him his own car (unsung-stories--he-walked-all-night-to-his-first-day; voice: ElevenLabs Clark, key C sk_0a15…)
