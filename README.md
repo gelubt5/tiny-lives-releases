@@ -57,3 +57,12 @@ Every new episode also gets a ~50–55 s vertical English Short, published on th
    url https://raw.githubusercontent.com/gelubt5/tiny-lives-releases/mcp-pl-short-<slug>/pl-short-<slug>.mp4,
    English catchy title with emoji + "#shorts", English description (facts, question, #shorts + hashtags), 6–9 tags.
 5. Add it to `episodes.json` "shorts_en".
+
+## Romanian vertical episode with the drawn narrator Nea Lucică (since 05.12.2026, Gelu's request)
+Nea Lucică = the channel's drawn presenter (old craftsman: flat cap, round glasses, white moustache, giant fork pointer),
+lip-synced to the narration, blinks, points up at the scene at every scene start, waves at start/end. Example: `ep/furculita`.
+1. `ep/<slug>/script.py` with `TITLE` (Romanian, on screen) and `S` = 7 Romanian blocks (~1,000 chars, block 0 = "Salut, eu sunt Nea Lucică! ...").
+2. `ELEVENLABS_API_KEY=... python3 tts_el.py ep/<slug>` (voice Paul D, ONE take).
+3. `ep/<slug>/episode.py` (copy ep/furculita), `cd ep/<slug> && python3 episode.py` -> check out/p*.png.
+4. `bash build_vertical.sh ep/<slug>` -> `ep/<slug>/vertical.mp4` (1080x1920: title, scene, captions, Nea Lucică at the bottom).
+5. Host on an orphan branch `mcp-pl-ro-<slug>` (only `pl-ro-<slug>.mp4`, no lansio.json) and publish once with mcp__leo__publish_video.
