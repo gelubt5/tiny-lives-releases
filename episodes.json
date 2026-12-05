@@ -137,6 +137,20 @@
    "youtube": "https://youtu.be/ylkmCdIc0z8",
    "format": "vertical_ro",
    "narrator": "Nea Lucică"
+  },
+  {
+   "slug": "popcornul",
+   "title": "Movie Theaters Once BANNED Popcorn?! 🍿 Where Does Popcorn Come From? #shorts",
+   "date": "2026-12-05",
+   "youtube": "https://youtu.be/ndT8CCqaPlo",
+   "format": "short_en"
+  },
+  {
+   "slug": "periuta-de-dinti",
+   "title": "The Toothbrush Was Invented in JAIL?! 🪥 Where Does the Toothbrush Come From? #shorts",
+   "date": "2026-12-05",
+   "youtube": "scheduled 2026-12-05 18:57 (Leo id 792)",
+   "format": "short_en"
   }
  ],
  "avoid": [
@@ -145,10 +159,8 @@
   "artificiile (fireworks — too tied to New Year, skipped 02.12.2026)"
  ],
  "backlog": [
-  "popcornul",
   "guma de mestecat",
   "blugii",
-  "periuța de dinți",
   "sushi",
   "pâinea",
   "lingura",
@@ -303,6 +315,18 @@
    "title": "Was the Sandwich Invented at a CARD TABLE? 🥪 Where Do Sandwiches Come From? #shorts",
    "date": "2026-12-03",
    "youtube": "https://youtu.be/kIbwKRQeVXM"
+  },
+  {
+   "slug": "popcornul",
+   "title": "Movie Theaters Once BANNED Popcorn?! 🍿 Where Does Popcorn Come From? #shorts",
+   "date": "2026-12-05",
+   "youtube": "https://youtu.be/ndT8CCqaPlo"
+  },
+  {
+   "slug": "periuta-de-dinti",
+   "title": "The Toothbrush Was Invented in JAIL?! 🪥 Where Does the Toothbrush Come From? #shorts",
+   "date": "2026-12-05",
+   "youtube": "scheduled 2026-12-05 18:57 (Leo id 792)"
   }
  ],
  "note": "Shorts in ENGLISH only (no Romanian long episodes since 30.11.2026). Prefer INTERNATIONAL topics from many countries (Gelu, 30.11.2026); Romanian topics only occasionally. No holiday topics."
