@@ -1,0 +1,19 @@
+{
+ "title": "OpenAI Says Its AI Disproved the Smooth 4D Poincaré Conjecture, but Nobody Has Verified It Yet",
+ "yt_title": "OpenAI Says AI Disproved the 4D Poincaré Conjecture. Is It Real?",
+ "yt_description": "OpenAI says an unreleased internal AI model has disproved the smooth four-dimensional Poincaré conjecture, one of the last open pieces of math's most famous shape problem. Six new papers claim infinitely many \"exotic four-spheres\" and come with a Lean proof, but nothing has been independently verified or peer reviewed yet.\n\nFull news: https://itnewsainews.xpigeon.net\n\nSources:\n- N環球: https://nglobenews.com/en/article/us-openai-poincare-conjecture-exotic-four-spheres-2026-12-05\n- OfficeChai: https://officechai.com/ai/openai-says-it-has-disproved-the-smooth-4d-poincare-conjecture-the-last-open-piece-of-maths-most-famous-shape-problem/\n- Startup Fortune: https://startupfortune.com/openai-says-its-ai-disproved-the-smooth-4d-poincar-conjecture-and-nobody-has-checked-it/\n\nAnimated presenter, voice and visuals made with AI.\nMore tech & AI news: https://itnewsainews.xpigeon.net\n\n#OpenAI #AI #Math #PoincareConjecture #TechNews",
+ "yt_tags": [
+  "OpenAI",
+  "AI news",
+  "Poincare conjecture",
+  "AI math",
+  "exotic spheres",
+  "Lean proof",
+  "topology",
+  "tech news",
+  "IT News AI News"
+ ],
+ "caption": "OpenAI says its secret, unreleased AI model just disproved the smooth 4D Poincaré conjecture, a question open for decades 🤯 Six papers claim infinitely many \"exotic four-spheres\", but no one outside OpenAI has verified it yet, and a public Lean check is underway 🧮\n\nOn YouTube: {youtube}\nFull news: https://itnewsainews.xpigeon.net\n\n#OpenAI #AI #Math #TechNews",
+ "script": "Welcome to IT News, AI News! OpenAI says its AI just cracked one of the hardest puzzles in math. Big claim. Let's unpack it. On December fourth, OpenAI posted six new math papers, signed by just one author: OpenAI. The work came from an unreleased, internal AI model. Nobody outside the company can use it yet. The target? The smooth Poincaré conjecture, in four dimensions. Yes, four. Don't try to picture it, your brain will crash. Back in nineteen oh four, Henri Poincaré asked: if a shape passes every basic test for a sphere, is it really a sphere? Grigori Perelman settled three dimensions. Stephen Smale handled five and up. Michael Freedman solved the rough version of four. But the smooth four dimensional case stayed open for decades. The last missing piece. OpenAI says the answer is no. Its papers build exotic four spheres: shapes that look like a sphere, but can't be smoothly turned into the standard one. And not just one. The papers claim there are infinitely many of these weird spheres. The longest paper runs one hundred seventy seven pages, using a knot theory tool called Khovanov homology. OpenAI also released a formal proof in Lean, a language where a computer checks every logical step. But here's the catch. OpenAI's own note says Lean and its checking tool were not run while preparing that release. So right now, nothing is independently verified, and the papers are not peer reviewed. A public Lean check is already underway. Mathematicians are careful for a reason. In October, OpenAI pulled three AI math papers within a day, after finding a mistake. And no million dollar prize here. This one is not a Millennium Problem. Just eternal bragging rights. If it holds up, AI just made math history. Read the full story on itnewsainews dot xpigeon dot net!",
+ "article_path": "itnews/2026-12-06-0945-openai-poincare.json"
+}
