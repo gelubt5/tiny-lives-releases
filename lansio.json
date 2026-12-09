@@ -1,0 +1,21 @@
+{
+ "title": "Claude Helps Find a Possible Dwarf Planet Hidden in NASA Telescope Data",
+ "yt_title": "AI Went Looking for Planet Nine and Found a Possible Dwarf Planet Instead",
+ "yt_description": "A University of Toronto PhD student asked Anthropic's Claude to find Planet Nine. It didn't, but in just under five hours it spotted a 700-900 km object far beyond Neptune in public NASA TESS images. An MIT team found the same object (TESS TNO-2) independently, and it is still a candidate awaiting confirmation.\n\nFull news: https://itnewsainews.xpigeon.net\n\nSources:\n- Reuters (via Yahoo News): https://sg.news.yahoo.com/claude-helped-dwarf-planet-candidate-040849017.html\n- The Next Web: https://thenextweb.com/news/claude-dwarf-planet-candidate-tess-anthropic\n- Anthropic: https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data\n\nAnimated presenter, voice and visuals made with AI.\nMore tech & AI news: https://itnewsainews.xpigeon.net\n\n#AI #Claude #Astronomy #DwarfPlanet #NASA #TechNews",
+ "yt_tags": [
+  "AI",
+  "Claude",
+  "Anthropic",
+  "dwarf planet",
+  "Planet Nine",
+  "NASA TESS",
+  "astronomy",
+  "MIT",
+  "AI news",
+  "tech news",
+  "space discovery"
+ ],
+ "caption": "Asked to find the mysterious Planet Nine, Anthropic's Claude came up empty, but in under five hours it spotted a possible dwarf planet, 700-900 km wide, hiding in public NASA telescope images. MIT found the same object independently; it's still a candidate awaiting confirmation. 🔭🪐\nOn YouTube: {youtube}\nFull news: https://itnewsainews.xpigeon.net\n#AI #Astronomy #DwarfPlanet #TechNews",
+ "script": "Welcome to IT News, AI News! An AI went looking for a mystery planet, and came back with a brand new world instead! In November, Nolan Koblischke, a PhD student at the University of Toronto, gave Anthropic's Claude a simple job: find Planet Nine. Planet Nine is a hypothetical giant world, proposed back in twenty sixteen. Astronomers have hunted it for years. Nobody has ever seen it. So Claude dug into free, public images from NASA's TESS space telescope, a satellite built to hunt planets around other stars. It wrote its own software to stack the pictures along possible orbits, testing up to twenty five thousand paths for each patch of sky. Planet Nine? No show. Sorry, Planet Nine fans! But in just under five hours, Claude spotted something else: a faint, slow moving dot, far beyond Neptune. The object shows up in TESS images from December twenty nineteen, and again in twenty twenty two and twenty twenty three. Over those four years, it crept across the sky by about seven Moon widths. And an old Subaru telescope photo showed it right where the orbit predicted. Its size? Roughly seven hundred to nine hundred kilometers across. That's about one third the width of Pluto. And at the far end of its orbit, it swings out almost twice as far from the Sun as Pluto. Talk about keeping your distance! Plot twist: a team at MIT, led by Te Han, found the very same object on its own, in eight years of TESS images. They call it TESS T N O two. Koblischke joined their paper as a co-author, and combining both data sets made the orbit about four times more precise. Important: it is still a candidate, not an official dwarf planet. The measurements have been sent to the Minor Planet Center. And Claude is on a roll. Amateur researchers used it to flag another candidate, about five hundred ninety kilometers wide, in early Rubin Observatory images. Koblischke says his prompt was simple enough that someone outside astronomy could have written it. So, who is next? Read the full story on itnewsainews dot xpigeon dot net. See you next time!",
+ "article_path": "itnews/2026-12-09-1846-claude-dwarf-planet.json"
+}
