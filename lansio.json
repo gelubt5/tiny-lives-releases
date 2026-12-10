@@ -1,0 +1,20 @@
+{
+ "title": "Google Launches Gemini Minis: Tiny AI Coworkers With Their Own Email",
+ "yt_title": "Google Launches Gemini Minis: Tiny AI Coworkers With Their Own Email",
+ "yt_description": "Google just launched Gemini Minis: small AI agents inside Google Workspace that take over recurring work like onboarding, weekly sales reports and launch checklists. Team Minis even get their own work email, Drive, calendar and cloud computer, and admins can choose Gemini 4 Neon or Anthropic's Claude Opus and Sonnet 5.5, with OpenAI models coming to preview soon.\n\nFull news: https://itnewsainews.xpigeon.net\n\nSources:\n- Tech Startups: https://techstartups.com/2026/12/09/google-launches-minis-new-ai-agents-designed-to-automate-routine-work-traditionally-performed-by-human-employees/\n- YourStory: https://yourstory.com/ai-story/gemini-minis-google-workspace-ai-assistants\n- The Optimist News: https://theoptimist.news/google-gemini-minis-workspace-ai-agents/\n- TechCrunch: https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/\n\nAnimated presenter, voice and visuals made with AI.\nMore tech & AI news: https://itnewsainews.xpigeon.net\n\n#Google #Gemini #AIagents #GoogleWorkspace #AINews",
+ "yt_tags": [
+  "Gemini Minis",
+  "Google Gemini",
+  "Google Workspace",
+  "AI agents",
+  "Gemini agent",
+  "Claude",
+  "AI news",
+  "tech news",
+  "enterprise AI",
+  "IT News AI News"
+ ],
+ "caption": "Google just gave offices tiny AI coworkers 🤖 Gemini Minis run recurring jobs inside Workspace, and Team Minis even get their own email, Drive and calendar. Admins can pick Gemini, Claude or, soon, OpenAI models ✨\nOn YouTube: {youtube}\nFull news: https://itnewsainews.xpigeon.net\n#Google #Gemini #AIagents #AINews",
+ "script": "Welcome to IT News, AI News! Google just gave your office some tiny new coworkers, and they're called Gemini Minis. Announced on Wednesday, Minis are small AI agents that live inside Google Workspace and take over the boring jobs that repeat every week. Think onboarding a new hire, a weekly sales report, or a launch checklist. Set it up once, and the Mini keeps doing it. There are two flavors. Personal Minis work only for you, under your own permissions, and only see the files you allow. Team Minis are shared by a whole team. And here's the wild part: each one gets its very own work account. That means its own company email address, its own Drive, its own calendar, and even its own cloud computer. No desk required! You can mention a Mini in Google Chat or Docs, and it edits and comments under its own name, right in the version history. The tasks run in the cloud, so the work keeps going after you close your laptop. Your Mini never needs a coffee break. Through connectors, Minis can reach Gmail, Drive, Slack, Microsoft three sixty five, Jira, Salesforce and ServiceNow. Now, safety. Team Minis start with zero access to private emails, chats or files. People have to hand that over on purpose. Admins get a new console with approval checkpoints for sensitive actions, spending caps, and full audit logs. The brain is a surprise too. The default is Gemini four Neon, but admins can switch on Anthropic's Claude Opus or Claude Sonnet five point five. And OpenAI models are set to enter preview inside the Gemini agent in mid December. Rivals, all under one roof! Team Minis are in preview now for Business and Enterprise plans, and personal Minis follow in the coming weeks. Google says your company data won't be used to train its models. One early customer says Workspace goes from asking a question to handing off the job. So, would you hire a Mini? Tell us in the comments, and read the full story on itnewsainews dot xpigeon dot net!",
+ "article_path": "itnews/2026-12-10-1850-gemini-minis.json"
+}
