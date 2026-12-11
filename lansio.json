@@ -1,0 +1,20 @@
+{
+ "title": "Getty Images Loses UK Appeal Against Stability AI",
+ "yt_title": "Getty Images LOSES AI Copyright Appeal: Court Says AI Model Is NOT a Copy",
+ "yt_description": "Getty Images just lost its UK appeal against Stability AI. The Court of Appeal in London ruled that the Stable Diffusion model is not an \"infringing copy\" of Getty's photos, because the model stores learned weights, not pictures. But the biggest question, whether AI training needs a licence, is still open.\n\nFull news: https://itnewsainews.xpigeon.net\n\nSources:\n- Reuters (via Global Banking & Finance Review): https://www.globalbankingandfinance.com/getty-images-loses-appeal-uk-lawsuit-over-ai-image-generator/\n- Unite.AI: https://www.unite.ai/getty-images-loses-uk-copyright-appeal-over-model-weights/\n- TheOutpost.ai: https://theoutpost.ai/news-story/getty-loses-its-uk-appeal-against-stability-ai-but-the-bigger-copyright-question-is-untouched-34963/\n\nAnimated presenter, voice and visuals made with AI.\nMore tech & AI news: https://itnewsainews.xpigeon.net\n\n#AI #Copyright #GettyImages #StabilityAI #StableDiffusion #TechNews",
+ "yt_tags": [
+  "Getty Images",
+  "Stability AI",
+  "Stable Diffusion",
+  "AI copyright",
+  "AI news",
+  "tech news",
+  "UK Court of Appeal",
+  "generative AI",
+  "AI law",
+  "IT News AI News"
+ ],
+ "caption": "Getty Images just lost its UK appeal against Stability AI ⚖️ The Court of Appeal says the Stable Diffusion model is not a copy of Getty's photos, because it stores learned numbers, not pictures. The big question, whether AI training needs a licence, is still open 🤖\n\nOn YouTube: {youtube}\nFull news: https://itnewsainews.xpigeon.net\n\n#AI #Copyright #GettyImages #StabilityAI",
+ "script": "Welcome to IT News, AI News! Big legal drama in London: Getty Images just lost its appeal against Stability AI. Getty, the giant stock photo company, first sued back in January, twenty twenty-three. The claim? Millions of its pictures were used to train the Stable Diffusion image generator, without permission. But at the trial in twenty twenty-five, Getty dropped its main copyright claims. There was no proof the training happened in the UK. So it bet everything on one clever idea: the AI model itself is an infringing copy, brought into Britain. In November twenty twenty-five, the High Court said no. Getty only won a tiny point about its watermarks showing up in AI pictures. And on Thursday, the Court of Appeal said no again. Unanimously. Why? Because the model doesn't store Getty's photos. It stores weights: numbers learned during training. Size check! The early model weights were about three point four gigabytes. The training dataset? Two hundred twenty terabytes! That's like pouring an ocean into a coffee mug. Spoiler: the ocean does not fit. The judges also said the import rules Getty used are about physical objects. A download is not a box at the border. Stability's top lawyer said the judgment resolves the copyright concerns at the core of the case. Getty told Reuters that governments should demand more transparency, so creators can see how their work is used. But the biggest question is still open: does training AI on copyrighted work need a licence? British courts have not decided yet. And Getty's separate lawsuit against Stability in the United States is still going. Round two, anyone? Want all the legal details? Read the full story on itnewsainews dot xpigeon dot net. See you next time!",
+ "article_path": "itnews/2026-12-11-1147-getty-appeal-loss.json"
+}
