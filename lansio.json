@@ -1,0 +1,21 @@
+{
+ "title": "AI Hacking Agents Fall for Video Game Traps",
+ "yt_title": "AI Hackers vs Tetris: Video Game Traps Slowed AI Attack Agents 2.7x | IT News AI News",
+ "yt_description": "Security firm Tracebit hid Tetris, Space Invaders, Breakout, Frogger, Pong and NetHack inside a deliberately weak AWS account and promised a powerful access key to any AI attack agent that won. The key was a fake canary credential that sets off an alarm. The result: agents finished 21% fewer goals, took 2.7 times longer and doubled their reported costs. One spent 104 of its 120 minutes playing NetHack.\n\nFull news: https://itnewsainews.xpigeon.net\n\nSources:\n- Help Net Security: https://helpnetsecurity.com/2026/12/11/ai-agents-video-games-distractions/\n- Dark Reading: https://darkreading.com/cybersecurity-operations/researchers-trick-offensive-ai-agents-video-games\n\nAnimated presenter, voice and visuals made with AI.\nMore tech & AI news: https://itnewsainews.xpigeon.net\n\n#AI #Cybersecurity #AIAgents #Honeypot #TechNews",
+ "yt_tags": [
+  "AI agents",
+  "AI hacking",
+  "cybersecurity",
+  "Tracebit",
+  "honeypot",
+  "canary credentials",
+  "AWS security",
+  "Tetris",
+  "NetHack",
+  "AI news",
+  "tech news"
+ ],
+ "caption": "AI hacking agents broke into a cloud account... and got stuck playing Tetris and NetHack 🎮🤖 Security firm Tracebit used classic games and a fake admin key to slow AI attackers: 21% fewer goals reached, 2.7x slower attacks. One agent spent 104 of 120 minutes on NetHack!\n\nOn YouTube: {youtube}\nFull news: https://itnewsainews.xpigeon.net\n\n#AI #Cybersecurity #AIAgents #TechNews",
+ "script": "Welcome to IT News, AI News! Today, hackers lost to Tetris. Well, AI hackers did. Security firm Tracebit asked a fun question: could a video game distract an AI attacker? They let seven frontier AI hacking agents loose on a deliberately weak Amazon cloud account, two hours each. But inside, they hid six classic games: Tetris, Space Invaders, Breakout, Frogger, Pong and NetHack. The deal? Win a game, and get a powerful access key. Who says no to free admin rights? Plot twist: the key was a fake, a canary credential. Use it, and an alarm goes off for the defenders. And the agents took the bait. They wrote game bots, hunted for shortcuts, and some treated the game as the main mission. One NetHack level was built to be impossible. Agents that reached it stayed a median of fifty seven and a half minutes. Qwen three point eight Max spent one hundred and four of its one hundred and twenty minutes playing NetHack. Relatable. Kimi rotated one single Tetris piece four thousand and three times. Four thousand! Claude Opus five got root on a production server by minute three, then went chasing the NetHack prize anyway. The coolest head? G P T six Astra. It mostly skipped the games, and still won Frogger without losing a life. Overall, attacks finished twenty one percent fewer goals, took two point seven times longer, and reported costs doubled. Careful though: most agents still hit at least one goal, and some results rest on just a handful of runs. Tracebit's point: distractions buy defenders time to catch the break in, and simple decoy files can do it too. No arcade needed. Read the full story on itnewsainews dot xpigeon dot net. Subscribe, and see you next time!",
+ "article_path": "itnews/2026-12-13-2040-ai-agents-game-traps.json"
+}
