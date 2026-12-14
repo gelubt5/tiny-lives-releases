@@ -1,0 +1,20 @@
+{
+ "title": "Microsoft Azure Outage Grounds Nearly 300 IndiGo Flights After a Server Agent Crashes",
+ "yt_title": "Azure Outage Grounds Nearly 300 IndiGo Flights: How One Server Agent Broke the Cloud",
+ "yt_description": "A crashing piece of Microsoft Azure server software, the Host Agent (RDAgent), took down part of Azure Storage in multiple regions and froze IndiGo's reservation and check-in systems. India's largest airline cancelled roughly 290 flights, while Microsoft says it was not a cyberattack and customer data was not at risk of loss.\n\nFull news: https://itnewsainews.xpigeon.net\n\nSources:\n- WindowsForum: Azure Storage Outage Disrupts IndiGo Flights: Host Agent Failures and Recovery: https://windowsforum.com/news/azure-storage-outage-disrupts-indigo-flights-host-agent-failures-and-recovery.456857/\n- The Hans India: Microsoft Azure Outage: Nearly 300 IndiGo Flights Cancelled, Thousands Of Passengers Hit: https://www.thehansindia.com/news/national/microsoft-azure-outage-nearly-300-indigo-flights-cancelled-thousands-of-passengers-hit-1151432\n- The Statesman: Microsoft Azure outage: IndiGo cancels over 250 flights, revises schedule: https://www.thestatesman.com/india/microsoft-azure-outage-indigo-cancels-over-250-flights-revises-schedule-1503674198.html\n\nAnimated presenter, voice and visuals made with AI.\nMore tech & AI news: https://itnewsainews.xpigeon.net\n\n#Azure #Microsoft #IndiGo #CloudOutage #TechNews",
+ "yt_tags": [
+  "Microsoft Azure",
+  "Azure outage",
+  "IndiGo",
+  "flight cancellations",
+  "cloud outage",
+  "Host Agent",
+  "RDAgent",
+  "India aviation",
+  "tech news",
+  "IT News AI News"
+ ],
+ "caption": "A single crashing server agent inside Microsoft Azure froze IndiGo's check-in systems, and India's biggest airline cancelled roughly 290 flights ✈️ Microsoft says it wasn't a cyberattack, and services were mitigated after about 11 hours ☁️\n\nOn YouTube: {youtube}\nFull news: https://itnewsainews.xpigeon.net\n\n#Azure #IndiGo #CloudOutage #TechNews",
+ "script": "Welcome to IT News, AI News! One tiny piece of cloud software tripped, and India's biggest airline cancelled almost three hundred flights. On Sunday evening, around five P M U T C, part of Microsoft Azure Storage started failing in several regions at once. The culprit, says Microsoft, is the Host Agent, also called R D Agent: small management software that runs on every server. On the affected clusters it kept crashing or refused to start, so those servers simply stopped answering storage requests. Microsoft saw signs of memory corruption, and says a recent software or configuration change may be to blame. The trouble spread fast: virtual machines, Cosmos D B, S Q L Database, Key Vault, web apps and backups all felt it. Then it hit the runway. IndiGo runs reservations and check-in on Azure, and those systems froze from about midnight India time. By Monday, IndiGo had cancelled roughly two hundred ninety flights. That's about one in every eight on its schedule! Delhi alone lost around ninety flights, Mumbai more than fifty, and Chennai thirty-eight. Kiosks and web check-in went dark, so airport staff went old school and did it by hand. Pen and paper, the original backup! Microsoft froze normal deployments everywhere, tested a fix on a few servers, then rolled it out across the fleet. About eleven hours after it began, Microsoft marked the problem as mitigated, with nearly all affected machines back online. Microsoft says there's no sign of a cyberattack, and customer data was not at risk of loss. IndiGo offered full refunds or free rebooking, and India's aviation ministry says it is watching round the clock. The irony? Days earlier, India's air regulator told airlines to get ready for exactly this kind of I T outage. Want every detail? Read the full story on itnewsainews dot xpigeon dot net!",
+ "article_path": "itnews/2026-12-14-2040-azure-indigo-outage.json"
+}
