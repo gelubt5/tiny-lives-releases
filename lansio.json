@@ -1,0 +1,20 @@
+{
+ "title": "OpenAI Claims AI Proofs of the Riemann Hypothesis and abc Conjecture",
+ "yt_title": "OpenAI Says AI Proved the Riemann Hypothesis and abc Conjecture: Lean Checks Pass",
+ "yt_description": "OpenAI just posted twelve new math papers claiming AI-made proofs of the extended Riemann hypothesis and the abc conjecture, two of the most famous open problems in math. An MIT mathematician's Lean checks passed, but experts say human review is still needed.\n\nFull news: https://itnewsainews.xpigeon.net\n\nSources:\n- The Decoder: https://the-decoder.com/math-professor-calls-openais-new-extended-riemann-hypothesis-proof-a-psychedelic-dream-conjured-up-by-a-superhuman-ai/\n- Implicator: https://www.implicator.ai/openai-releases-twelve-manuscripts-claiming-solutions-long/\n- Wikipedia: https://en.wikipedia.org/wiki/OpenAI_bulk_release_of_mathematical_papers\n\nAnimated presenter, voice and visuals made with AI.\nMore tech & AI news: https://itnewsainews.xpigeon.net\n\n#AI #OpenAI #RiemannHypothesis #Math #TechNews",
+ "yt_tags": [
+  "OpenAI",
+  "Riemann hypothesis",
+  "abc conjecture",
+  "AI math",
+  "Lean proof",
+  "Millennium Prize",
+  "AI news",
+  "tech news",
+  "mathematics",
+  "IT News AI News"
+ ],
+ "caption": "OpenAI says its AI proved the Riemann hypothesis and the abc conjecture 🤯 An MIT mathematician's Lean checks passed, but experts warn the proofs still need real human review. History in the making, or the world's longest maybe? 🧮\n\nOn YouTube: {youtube}\nFull news: https://itnewsainews.xpigeon.net\n\n#AI #OpenAI #Math #TechNews",
+ "script": "Welcome to IT News, AI News! OpenAI just claimed a prize that mathematicians have chased for more than a century and a half! On December twelfth, OpenAI added twelve new math papers to its public GitHub repository. The headline claim? A proof of the extended Riemann hypothesis, one of the most famous unsolved problems in all of math. The Riemann hypothesis is about where the zeros of the zeta function sit, and it quietly controls how prime numbers are spread out. It is also a Millennium Prize problem, with one million dollars waiting for whoever cracks it. No pressure! And that's not all. The same batch claims the famous abc conjecture too, plus Schanuel's conjecture. The Riemann paper alone runs to about one hundred and fifty pages. Bring snacks. Most of the results came from an unreleased internal OpenAI model, using roughly three hours of thinking per result. Here's the twist: the proofs also come in Lean, a computer language that checks every single logical step. MIT mathematician Andrew Sutherland ran those Lean proofs through his own tests, with Claude Code helping out. The Riemann proof and several versions of abc passed every test he ran. One other statement failed a comparison. But a Lean check only covers the statements as they are written in code. Whether they match the papers is a separate question. Math professor Abhishek Saha says the Riemann proof leans heavily on two other AI-written papers, more than three hundred pages combined. He called it a psychedelic dream conjured up by a superhuman AI. Not exactly textbook math! So, history in the making, or the world's longest maybe? Human mathematicians still have to read it, line by line. Read the full story on itnewsainews dot xpigeon dot net. See you next time!",
+ "article_path": "itnews/2026-12-14-1137-openai-riemann-abc.json"
+}
