@@ -1,0 +1,22 @@
+{
+ "title": "Google's Gemini Titanium Found 100+ Zero-Days in 48 Hours, and Only Vetted Defenders Can Use It",
+ "yt_title": "Google's Gemini Titanium Found 100+ Zero-Days in 48 Hours, and It's Locked Away",
+ "yt_description": "Google just unveiled Gemini Titanium, an AI model built for the hardest cybersecurity jobs. Five researchers with 48 hours of early access reported more than 100 zero-day flaws, and Google's Chrome team says it found 140 unknown Chromium bugs. But only vetted defenders can use it, through the new Fairwind Beacon program.\n\nFull news: https://itnewsainews.xpigeon.net\n\nSources:\n- The New Stack: https://thenewstack.io/gemini-titanium-cybersecurity-model/\n- Cyber Security News: https://cybersecuritynews.com/gemini-titanium-uncover-100-zero-day/\n- Trending Topics: https://www.trendingtopics.eu/gemini-titanium-google-cyber-model/\n\nAnimated presenter, voice and visuals made with AI.\nMore tech & AI news: https://itnewsainews.xpigeon.net\n\n#AI #Cybersecurity #Google #Gemini #ZeroDay #TechNews",
+ "yt_tags": [
+  "Gemini Titanium",
+  "Google",
+  "Gemini",
+  "cybersecurity",
+  "zero-day",
+  "AI security",
+  "vulnerabilities",
+  "Fairwind Beacon",
+  "CodeMender",
+  "Chromium",
+  "AI news",
+  "tech news"
+ ],
+ "caption": "Google built an AI hacker so good it keeps it under lock and key 🔒 Gemini Titanium helped five researchers report 100+ zero-day flaws in just 48 hours, and found 140 unknown bugs in Chromium. Only vetted defenders get access. 🛡️\n\nOn YouTube: {youtube}\nFull news: https://itnewsainews.xpigeon.net\n\n#AI #Cybersecurity #Google #TechNews",
+ "script": "Welcome to IT News, AI News! Google just built an AI hacker so good, it keeps it locked in a vault. Meet Gemini Titanium, a new Google model trained for the hardest cybersecurity jobs. It hunts for bugs, takes malware apart, writes patches, and helps security teams fight live attacks. Google gave five outside researchers early access for just forty eight hours. Their haul? More than one hundred zero day flaws, bugs nobody knew about. They are now being reported to the makers. Then Google's own Chrome security team pointed Titanium at the Chromium code. It found one hundred forty unknown flaws, and Google says five times more verified bugs than rival models. Security firm Wiz says it spotted a hidden attack chain in fifteen minutes. Other AI agents had spent over three hundred seventy hours and found nothing critical. On the bug hunting test called SEC bench Pro, it scored ninety two point two percent. So, can you try it? Nope! Not unless you are a very serious defender. Access goes through a new tier called Fairwind Beacon, for critical infrastructure, allied governments, and vetted security researchers, with background checks. Why so strict? Google says the same skills that defend a system could also be used to attack it. Partners include CrowdStrike, Palo Alto Networks, Zscaler and Chainguard. The price: six dollars per million tokens in, thirty dollars out. It follows Anthropic's Claude Mythos Preview, another cyber model kept for a small group of partners. Critics like Bruce Schneier say we only see a highlight reel, and they want independent audits. No outside tests exist yet. Read the full story on itnewsainews dot xpigeon dot net. Stay patched, and see you next time!",
+ "article_path": "itnews/2026-12-17-2037-gemini-titanium.json"
+}
