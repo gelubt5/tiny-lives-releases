@@ -1,0 +1,20 @@
+{
+ "title": "Anthropic's Claude Found 270 Biology Ideas, and There's $100M to Test Them",
+ "yt_title": "Anthropic's Claude Found 270 Biology Ideas, and There's $100M to Test Them",
+ "yt_description": "Anthropic just opened Claude Conjectures: a public catalog of 270 biology ideas found by thousands of Claude agents digging through DNA and protein data. Academic and nonprofit labs can get $120,000 in cash plus $100,000 in Claude credits per project to test them, from a pot of up to $100 million. The catch: none are peer reviewed, and Anthropic admits some will turn out false.\n\nFull news: https://itnewsainews.xpigeon.net\n\nSources:\n- Anthropic: https://www.anthropic.com/conjectures\n- SiliconANGLE: https://siliconangle.com/2026/12/17/anthropic-launches-claude-conjectures-biology-catalog-with-up-to-100m-in-grants/\n- Latent Space: https://latent.space/p/ainews-claude-conjectures/\n\nAnimated presenter, voice and visuals made with AI.\nMore tech & AI news: https://itnewsainews.xpigeon.net\n\n#AI #Anthropic #Claude #Biology #AINews #TechNews",
+ "yt_tags": [
+  "Anthropic",
+  "Claude",
+  "Claude Conjectures",
+  "AI biology",
+  "AI for science",
+  "genomics",
+  "DNA",
+  "research grants",
+  "AI news",
+  "tech news"
+ ],
+ "caption": "Anthropic's Claude agents combed through DNA and protein data and came back with 270 biology \"conjectures\", from a new brain gene to shark smell receptors. Now labs can get up to $220K per project (cash + Claude credits) to test them in the real world, from a $100M pot. 🧬🤖\n\nOn YouTube: {youtube}\nFull news: https://itnewsainews.xpigeon.net\n\n#AI #Anthropic #Biology #TechNews",
+ "script": "Welcome to IT News, AI News! Anthropic just opened a giant catalog of biology ideas, and every single one was found by Claude. It's called Claude Conjectures, and it comes with up to one hundred million dollars to test them in real labs. Here's how it worked. Thousands of Claude agents spent about two months digging through public DNA and protein data. One trick is called genome gazing. Claude reads up to sixty-four thousand letters of raw DNA and hunts for patterns. Then other agents played the grumpy reviewer, checking every lead against published research and trying to reproduce it. The result? Tens of thousands of candidate discoveries. Anthropic's scientists picked just two hundred and seventy for the launch. Tough audition! And the ideas are wild. Some genetic codes may read four, eight, or even sixteen letters at a time, instead of the usual three. There's an overlooked gene active in the human brain, and a brand new family of smell receptors in sharks. Sniff sniff! Anthropic's own lab already has early evidence for four of them, including a new family of DNA cutting enzymes. Now the money. Each project gets one hundred twenty thousand dollars in cash, plus one hundred thousand in Claude credits. Only academic and nonprofit labs can apply, with one grant per conjecture. Companies are left out. The catch: labs must share their results within six months, even if the idea turns out to be wrong. And Anthropic admits some conjectures will be false, and some may already be known. None are peer reviewed. Applications are open now, and reviews start in the first week of January. AI proposes, scientists test! Can AI really speed up biology? Read the full story on itnewsainews dot xpigeon dot net!",
+ "article_path": "itnews/2026-12-18-2037-claude-conjectures.json"
+}
