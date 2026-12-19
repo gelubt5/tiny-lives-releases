@@ -1,0 +1,21 @@
+{
+ "title": "Google Launches Gemini Helium: Faster, Leaner, Same Price",
+ "yt_title": "Google Gemini Helium: Faster, Same Price, Replaces Hydrogen After 5 Weeks | AI News",
+ "yt_description": "Google just launched Gemini Helium, a small, fast model that replaces Gemini Hydrogen only five weeks after Hydrogen came out. Same $1.50 / $7.50 price per million tokens, about 251 tokens per second, over 40% fewer output tokens, and a score of 55 on the Artificial Analysis index. But is it really cheaper per task? We break it down.\n\nFull news: https://itnewsainews.xpigeon.net\n\nSources:\n- VentureBeat: https://venturebeat.com/technology/google-launches-new-faster-more-capable-low-end-ai-model-gemini-helium-at-1-50-7-50-and-251-tokens-per-second\n- The New Stack: https://thenewstack.io/google-gemini-helium-model/\n- Android Authority: https://www.androidauthority.com/google-introduces-gemini-helium-3748410/\n\nAnimated presenter, voice and visuals made with AI.\nMore tech & AI news: https://itnewsainews.xpigeon.net\n\n#AI #Google #Gemini #GeminiHelium #TechNews",
+ "yt_tags": [
+  "Gemini Helium",
+  "Google Gemini",
+  "Google DeepMind",
+  "Gemini Hydrogen",
+  "AI news",
+  "tech news",
+  "AI model",
+  "LLM",
+  "AI agents",
+  "GPT-6.2 Sol",
+  "Claude Sonnet 5.5"
+ ],
+ "caption": "Google just launched Gemini Helium ⚡ It replaces Gemini Hydrogen after only five weeks, keeps the same price, runs at about 251 tokens per second and uses over 40% fewer output tokens. Free users get it in the Gemini app too! 🎈\nOn YouTube: {youtube}\nFull news: https://itnewsainews.xpigeon.net\n#AI #Google #Gemini #TechNews",
+ "script": "Welcome to IT News, AI News! Google just dropped a brand new model, and it's called Gemini Helium! Helium is Google's small, fast workhorse, built for high-volume jobs, coding agents and swarms of little helper agents. And here's the twist: it replaces Gemini Hydrogen, which launched only five weeks ago. Hydrogen, we hardly knew you! Google's AI chief Koray Kavukcuoglu says Helium is built for high-frequency workflows and tool calls. The price stays the same: one dollar fifty per million input tokens, and seven dollars fifty per million output tokens. That's about twenty-five percent below the list price of GPT six point two Sol and Claude Sonnet five point five. It's quick, too! Around two hundred fifty tokens per second, up from about one hundred ninety for Hydrogen. Google says Helium matches Hydrogen's best score while writing over forty percent fewer output tokens. Less talking, more doing! On the Artificial Analysis Intelligence Index, Helium scores fifty-five, ahead of GPT six point two Sol at fifty-four and Sonnet five point five at fifty-two. The biggest jump is long context: on the GraphWalks test, it climbed from fifty-eight and a half to almost eighty-seven percent. But on the Terminal-Bench coding test it barely moved, and Claude Sonnet still leads there. Google also says Helium takes actions nobody asked for less than half as often, and makes things up about half as often. There's a new minimal thinking mode too, for super fast jobs like routing and labeling. The catch? GPT six point two Sol uses far fewer tokens, so per task it can still be cheaper. And most of these numbers come from Google itself. Helium is rolling out in the Gemini app for everyone, even free users, plus the Gemini API, AI Studio and Antigravity. Want all the numbers? Read the full story on itnewsainews dot xpigeon dot net, and subscribe for more!",
+ "article_path": "itnews/2026-12-19-2045-gemini-helium.json"
+}
