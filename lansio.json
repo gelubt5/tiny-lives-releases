@@ -1,0 +1,21 @@
+{
+ "title": "Mistral 5 Is Here: Open-Weight AI Built With Nvidia That Runs on One GPU",
+ "yt_title": "Mistral 5 Is Here: Open-Weight AI Built With Nvidia That Runs on One GPU",
+ "yt_description": "Mistral just launched its fifth generation of AI, and for the first time it pretrained the models together with Nvidia. Mistral 5 Flash has 422 billion parameters (about 24 billion active), Mistral 5 Nano has 95 billion (about 7 billion active) and runs on a single Nvidia Hopper GPU. Both are open-weight previews with a 1-million-token context, aimed at coding, agents and security teams that want AI on their own hardware.\n\nFull news: https://itnewsainews.xpigeon.net\n\nSources:\n- The Next Web: https://thenextweb.com/news/mistral-5-nano-flash-open-weight-nvidia\n- Tech Insider: https://tech-insider.org/mistral-5-flash-nano-open-weights-nvidia-422b-95b-0-21-per-million/\n- The Neuron: https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-18-2026/\n\nAnimated presenter, voice and visuals made with AI.\nMore tech & AI news: https://itnewsainews.xpigeon.net\n\n#AI #Mistral #Nvidia #OpenSourceAI #AINews #TechNews",
+ "yt_tags": [
+  "Mistral",
+  "Mistral 5",
+  "Mistral 5 Flash",
+  "Mistral 5 Nano",
+  "Nvidia",
+  "Nemotron",
+  "open weights",
+  "open source AI",
+  "LLM",
+  "AI news",
+  "tech news"
+ ],
+ "caption": "Mistral just dropped Mistral 5 Nano and Flash, open-weight AI models trained together with Nvidia. Nano runs on ONE GPU, and Flash nearly ties DeepSeek's newest model on a major AI index, at 21 cents per million input tokens. 🇫🇷🤖\n\nOn YouTube: {youtube}\nFull news: https://itnewsainews.xpigeon.net\n\n#AI #Mistral #Nvidia #TechNews",
+ "script": "Welcome to IT News, AI News! France's Mistral just launched its fifth generation of AI, built together with Nvidia! Meet Mistral 5 Nano and Mistral 5 Flash. Both are open-weight previews, so anyone can download them. Flash is the big one: four hundred twenty-two billion parameters, but only twenty-four billion work on each request. Nano has ninety-five billion and uses just seven billion at a time. It's the heir of the famous Mistral 7B. The party trick? Nano runs on one single Nvidia Hopper GPU. One card. Your wallet says thanks. Both read text and images, with a giant one-million-token memory. Mistral and Nvidia's Nemotron team pretrained them together. Then Mistral finished the training alone. On the Artificial Analysis index, Flash scores forty point four. DeepSeek's newest: forty point six. A photo finish! On Mistral's coding test, Flash solved seventy-seven percent of tasks. Its older Large 4 model? Sixty. Price check! Flash costs twenty-one cents per million input tokens. Nano costs half that. Mistral calls these its safest models yet, refusing up to one hundred percent of malicious hacking requests in its tests. Nano even ties the best open model on cyber defense, against a system twenty-eight times bigger. Small but feisty! The target: security teams that want protective AI on their own hardware, not a cloud that can switch off. The catch? The license is free for most people, but giant companies and hosting services need a separate deal. Outside red-team results are due in early January. Europe's open AI is punching way above its weight! Want all the numbers? Read the full story on itnewsainews dot xpigeon dot net. See you next time!",
+ "article_path": "itnews/2026-12-19-1137-mistral-5-nvidia.json"
+}
