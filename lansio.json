@@ -1,0 +1,20 @@
+{
+ "title": "Anthropic's Next Claude Opus Will Refuse to Help With LLM Pretraining Research",
+ "yt_title": "Anthropic's Next Claude Opus Will Refuse LLM Pretraining Research | AI News",
+ "yt_description": "Anthropic says its next Claude Opus model will refuse to help with LLM pretraining research: pretraining data, tokenizers, architectures, optimizers and scaling, for all users by default. Blocked requests show a notice and fall back to an earlier Claude model. Anthropic calls it a safety step against \"compute multipliers\"; critics call it a moat, and one count found 291 reactions against and just 8 in favor.\n\nFull news: https://itnewsainews.xpigeon.net\n\nSources:\n- The Next Web: https://thenextweb.com/news/anthropic-claude-pretraining-research-block-next-opus\n- Gizmodo: https://gizmodo.com/some-legitimate-research-will-be-blocked-anthropic-adds-unpopular-new-safegaurd-2000854556\n\nAnimated presenter, voice and visuals made with AI.\nMore tech & AI news: https://itnewsainews.xpigeon.net\n\n#AI #Anthropic #Claude #AISafety #TechNews",
+ "yt_tags": [
+  "Anthropic",
+  "Claude",
+  "Claude Opus",
+  "AI safety",
+  "pretraining",
+  "LLM",
+  "compute multipliers",
+  "AI news",
+  "tech news",
+  "IT News AI News"
+ ],
+ "caption": "Anthropic's next Claude Opus will refuse to help with LLM pretraining research, and fall back to an older Claude if you ask. 🔒 Anthropic calls it safety; critics call it a moat, with 291 reactions against and only 8 in favor. 🤖\nOn YouTube: {youtube}\nFull news: https://itnewsainews.xpigeon.net\n#AI #Anthropic #Claude #AISafety",
+ "script": "Welcome to IT News, AI News! Anthropic just put a big new lock on its next Claude Opus model! On Friday, co-founder Sam McCandlish said the next Opus will refuse to help with pretraining research, the first big stage of building a language model. The blocked list: pretraining data, tokenizers, model architectures, optimizers and scaling. At every model size. And it is on by default, for all users. McCandlish himself said he expects the move to be unpopular. Ask anyway, and you get a visible notice, then the app falls back to an earlier Claude model. API developers can opt in to the same fallback. Still allowed: most reinforcement learning and kernel work. Machine learning for things like fraud detection or recommendations is not the target. But Anthropic says later models could get more blocks, possibly even on reinforcement learning. So why do it? Two words: compute multipliers. Clever tricks that reach the same smarts with fewer chips. Chips can be controlled, McCandlish argues. Ideas escape through papers, leaks, and people switching jobs. He lists three fears: unsafe models spreading, AI improving AI faster than humans can steer it, and China closing a lead he puts at six to twelve months. Here is the twist: Anthropic's own internal research models do not get these limits. The internet was not amused. One engineer counted three hundred seventy four reactions. Two hundred ninety one against, just eight in favor! Hugging Face boss Clem Delangue called it a very bad decision. Epic's Tim Sweeney said it is absolutely not a safety feature. Critics say it looks more like a moat against rivals, and some users are cancelling subscriptions under the tag Declaude. Ouch. McCandlish says he would rather see laws for all frontier labs, with waiting periods of maybe sixty to ninety days. The next Opus has no release date yet. Safety shield or business moat? Read the full story on itnewsainews dot xpigeon dot net, and subscribe to IT News, AI News!",
+ "article_path": "itnews/2026-12-20-2037-opus-pretraining-block.json"
+}
