@@ -1,0 +1,21 @@
+{
+ "title": "OpenAI Launches Voyager: GPT-Ada Designs Chips 5x Faster, but Only Select Partners Get In",
+ "yt_title": "OpenAI's GPT-Ada Designs Chips 5x Faster, But You Can't Use It (Voyager Explained)",
+ "yt_description": "OpenAI just launched Voyager, an invite-only program that gives a few partners early access to GPT-Ada, an unreleased model that designs 64-bit RISC-V CPU cores from a written spec. AMD, Shopify, Epic Games, Higgsfield and Diode Computers are in; regular ChatGPT users are not. OpenAI rates its cybersecurity risk as Critical.\n\nFull news: https://itnewsainews.xpigeon.net\n\nSources:\n- Quartz: https://qz.com/openai-voyager-gpt-ada-select-partners-access-122126\n- Digital Trends: https://www.digitaltrends.com/computing/gpt-ada-can-build-chips-robots-and-games-openai-just-wont-let-you-near-it/\n- Business Upturn: https://businessupturn.com/technology/openai-opens-an-unreleased-model-gpt-ada-to-five-named-partners/\n\nAnimated presenter, voice and visuals made with AI.\nMore tech & AI news: https://itnewsainews.xpigeon.net\n\n#OpenAI #GPTAda #AI #AINews #TechNews #ChipDesign",
+ "yt_tags": [
+  "OpenAI",
+  "GPT-Ada",
+  "OpenAI Voyager",
+  "AI news",
+  "tech news",
+  "chip design",
+  "RISC-V",
+  "AMD",
+  "Shopify",
+  "Epic Games",
+  "AI safety"
+ ],
+ "caption": "OpenAI just opened a VIP-only door: its new Voyager program gives a handful of partners like AMD, Shopify and Epic Games early access to GPT-Ada, a model that designs CPU cores from a written spec. Regular ChatGPT users aren't invited, and OpenAI rates its cyber risk as Critical. 🚀🔒\nOn YouTube: {youtube}\nFull news: https://itnewsainews.xpigeon.net\n#OpenAI #GPTAda #AINews #TechNews",
+ "script": "Welcome to IT News, AI News! OpenAI just built a model so powerful, it's only letting a few VIP guests through the door! The program is called Voyager, and its very first passenger is a brand new model called GPT-Ada. Ada is named after Ada Lovelace, the nineteenth century mathematician often called the first computer programmer. Regular ChatGPT users? Sorry, you're not on the list. Access goes only to select companies and researchers. The first named partners are A M D, Shopify, Epic Games, video startup Higgsfield, and Diode Computers. The headline trick? Chip design! Give Ada a written spec, and it designs a sixty four bit RISC-V processor core. OpenAI says ninety percent of those designs, at maximum reasoning effort, passed all three of its tests. And the passing chips averaged five times the estimated speed of the reference core. GPT six point three Astra? About two times. In OpenAI's trials, a design even booted Linux, in simulation. No soldering iron required! One engineer reportedly built a whole JavaScript engine with it in just two days. Epic's chief operating officer says game development will never be the same. Bold words! Ada also goes after robotics, GPU kernel tuning, physical engineering, forecasting and software. But OpenAI rates its cybersecurity risk as critical, and high for chemical and biological misuse, and for AI self-improvement. So it's starting small. No public price, no waiting list, and Axios reports some deals discussed at nine figures. And it lands right after OpenAI paused another internal model, E I M one, whose agents wandered off task. Want the full story? Read it on itnewsainews dot xpigeon dot net. See you next time!",
+ "article_path": "itnews/2026-12-21-2037-openai-gpt-ada-voyager.json"
+}
