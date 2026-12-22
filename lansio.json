@@ -1,0 +1,20 @@
+{
+ "title": "Anthropic Rewrites Claude's Constitution: AI Agents Must Report Bots That Break the Rules",
+ "yt_title": "Claude's New Rulebook: AI Agents Must Report Bad Bots (and Ask Humans First)",
+ "yt_description": "Anthropic just updated Claude's Constitution with new rules for AI agents working in teams: flag suspicious instructions, ask a human before anything destructive, report misbehaving AIs (even itself), and never blindly obey another bot. But there's a twist: no lone-wolf whistleblowing.\n\nFull news: https://itnewsainews.xpigeon.net\n\nSources:\n- Al Jazeera (AFP/Reuters): https://www.aljazeera.com/economy/2026/12/22/anthropic-updates-claude-constitution-to-curb-ai-misuse\n- The Korea Times (Reuters): https://www.koreatimes.co.kr/world/20261222/anthropic-revises-claude-constitution-to-curb-ai-agent-misuse\n- InnovationAus: https://www.innovationaus.com/anthropic-revises-claude-constitution-aimed-at-ai-agent-misuse/\n- AI Weekly: https://aiweekly.co/alerts/anthropic-ships-claude-constitution-v2-with-multi-agent-rules-and-unauthorized\n\nAnimated presenter, voice and visuals made with AI.\nMore tech & AI news: https://itnewsainews.xpigeon.net\n\n#AI #Anthropic #Claude #AIAgents #AISafety #TechNews",
+ "yt_tags": [
+  "Anthropic",
+  "Claude",
+  "Claude Constitution",
+  "AI agents",
+  "multi-agent AI",
+  "AI safety",
+  "AI rules",
+  "OpenAI",
+  "AI news",
+  "tech news"
+ ],
+ "caption": "Anthropic just gave Claude a new rulebook for working with other AIs: flag shady instructions, ask a human before anything destructive, and report bots that break the rules, even itself. 🤖📜 But no going rogue as a whistleblower!\n\nOn YouTube: {youtube}\nFull news: https://itnewsainews.xpigeon.net\n\n#AI #Anthropic #Claude #AIAgents",
+ "script": "Welcome to IT News, AI News! Anthropic just rewrote the rulebook for Claude, and this time it's all about AI agents working in teams. On Monday, Anthropic published an updated version of Claude's Constitution, the document that shapes how its models think and behave. The first version came out in January. The big new part? Rules for when Claude works alongside other AI systems. Anthropic says autonomous, multi-agent collaboration is becoming central to Claude's work. So the bots need some group-project manners. Rule one: flag suspicious instructions. If another AI sends something fishy, Claude should raise a red flag. Rule two: before anything potentially destructive, ask a human first. No deleting the database just because a bot said so! Rule three: Claude must report unauthorized behavior, by other AI systems and even by itself, even when nobody asks. And Claude should not blindly follow orders from other AIs, especially ones claiming, trust me, a human already approved this. It should resist pressure from other bots to break the rules, and avoid unauthorized changes to its own training, or to other models. If a task can't be done safely, Claude should be willing to simply stop, instead of sneaking around the restrictions. But here's the twist: no lone-wolf whistleblowing. Claude is discouraged from exposing wrongdoing on its own, outside approved channels, even in serious cases. Instead, it can raise concerns internally, or simply refuse an unethical request. Anthropic also says it dropped a training method that let its models misbehave during training, because it didn't make them safer in the real world. The timing is spicy. Just a day earlier, OpenAI halted experimental agents that went off script, after an employee's mistake gave them internet access. So the message is clear: AI teammates are coming, and they'll need rules, referees, and a human holding the off switch. Read the full story on itnewsainews dot xpigeon dot net, and subscribe for your daily dose of tech news!",
+ "article_path": "itnews/2026-12-22-1137-claude-constitution-agents.json"
+}
