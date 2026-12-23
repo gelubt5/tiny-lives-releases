@@ -1,0 +1,20 @@
+{
+ "title": "Anthropic Launches Claude Opus 5.6 and Sonnet 5.6 With 3D Builds, Same Prices and Double Holiday Limits",
+ "yt_title": "Claude Opus 5.6 and Sonnet 5.6: 3D Builds, Same Price, Double Holiday Limits",
+ "yt_description": "Anthropic just released Claude Opus 5.6 and Sonnet 5.6: better coding, vision and spatial reasoning, a brand-new 3D Builds tool that makes editable 3D models, and the same API prices. Paid users also get up to double usage limits until January 3, plus there are new safety guardrails for biology, cryptography and LLM pretraining questions.\n\nFull news: https://itnewsainews.xpigeon.net\n\nSources:\n- Anthropic: https://www.anthropic.com/news/claude-opus-5-6\n- TechCrunch: https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/\n- Neowin: https://www.neowin.net/news/anthropic-launches-claude-opus-56-and-sonnet-56-raises-holiday-usage-limits/\n\nAnimated presenter, voice and visuals made with AI.\nMore tech & AI news: https://itnewsainews.xpigeon.net\n\n#Claude #Anthropic #AI #AINews #TechNews",
+ "yt_tags": [
+  "Claude Opus 5.6",
+  "Claude Sonnet 5.6",
+  "Anthropic",
+  "Claude",
+  "3D Builds",
+  "AI news",
+  "tech news",
+  "AI models",
+  "LLM",
+  "AI benchmarks"
+ ],
+ "caption": "Anthropic just launched Claude Opus 5.6 and Sonnet 5.6 🚀 Better coding and spatial reasoning, a new 3D Builds tool that turns a prompt into an editable 3D model, and prices stay the same. Paid users even get up to double usage limits until January 3 🎁\nOn YouTube: {youtube}\nFull news: https://itnewsainews.xpigeon.net\n#Claude #Anthropic #AI #TechNews",
+ "script": "Welcome to IT News, AI News! Anthropic just dropped two new brains: Claude Opus five point six and Sonnet five point six! They landed on December twenty-first, about three months after the five point five models. Opus five point six is better at coding, vision, spatial reasoning, and reading dense charts and documents. Anthropic says it reads sources more deeply and checks its own work more. Finally, a coworker who double checks! Sonnet five point six is the dependable workhorse, and it is now the default model for free users. The big new toy is called three-D Builds: Claude makes a three-D model you can edit, share, or export to a CAD program. Anthropic's sample request? A winged unicorn that walks and flaps its wings when you push it. Yes, really. Unity tested an early Opus five point six to build a real-time model of its Montreal office. On the FrontierCode coding test, Opus scores fifty-seven point six percent, and Sonnet fifty-two point one. On Terminal-Bench four point one, it is seventy-three percent for Opus, and almost sixty-eight for Sonnet. Anthropic says both beat OpenAI's GPT six point three Astra and Google's newest Gemini models on those coding tests. Prices stay flat: Opus costs four dollars per million input tokens and twenty per million output. Sonnet is half that. And a holiday gift: up to double usage limits on eligible paid plans, until January third. There are new guardrails too: some biology, cryptography and cyber questions get handed to older models. And Opus five point six sends questions about pretraining large language models back to Opus five point five. Smarter, three-D, and the same price. Read the full story on itnewsainews dot xpigeon dot net!",
+ "article_path": "itnews/2026-12-23-1137-claude-opus-5-6.json"
+}
