@@ -1,0 +1,21 @@
+{
+ "title": "Ivanti Pulls Its Whole Helpdesk Cloud Offline After an AI-Driven Attack",
+ "yt_title": "Ivanti Pulls Its Whole Helpdesk Cloud Offline After an AI-Driven Attack",
+ "yt_description": "Ivanti has shut down its entire cloud ITSM (helpdesk) platform after an automated attack reached a database of credentials customers had shared with it. Ivanti says the attack used AI tooling, including the ARTEX framework, and Microsoft tracks the campaign as Storm-3429. Customers are told to treat shared credentials as compromised and rotate them now.\n\nFull news: https://itnewsainews.xpigeon.net\n\nSources:\n- CyberScoop: https://cyberscoop.com/ivanti-itsm-cloud-offline-artex-ai-attack-storm-3429/\n- The Hacker News: https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html\n- The Next Web: https://thenextweb.com/news/ivanti-itsm-cloud-offline-ai-attack-response-firms\n\nAnimated presenter, voice and visuals made with AI.\nMore tech & AI news: https://itnewsainews.xpigeon.net\n\n#Ivanti #Cybersecurity #AI #DataBreach #TechNews",
+ "yt_tags": [
+  "Ivanti",
+  "Ivanti ITSM",
+  "cyberattack",
+  "AI hacking",
+  "ARTEX",
+  "Storm-3429",
+  "Microsoft Entra ID",
+  "data breach",
+  "cybersecurity news",
+  "AI news",
+  "tech news"
+ ],
+ "caption": "Ivanti just pulled its entire helpdesk cloud offline 🚨 An automated, AI-driven attack (ARTEX, tracked by Microsoft as Storm-3429) reached a database of customer credentials, and hundreds of customers saw break-in attempts. If you use Ivanti ITSM: rotate every shared secret now 🔑\n\nOn YouTube: {youtube}\nFull news: https://itnewsainews.xpigeon.net\n\n#Cybersecurity #Ivanti #AI #TechNews",
+ "script": "Welcome to IT News, AI News! A big helpdesk cloud just got pulled offline, and AI hacking tools are in the middle of it. The company is Ivanti. It has shut down its entire cloud I T service management platform, the helpdesk software many big companies run on. It started on December seventeenth, with suspicious activity in one cloud region in Washington. By December twentieth, strange logins popped up in more environments, traced to Hong Kong, mainland China and Singapore. So Ivanti hit the big red button and suspended every cloud environment. Bold move, but better safe than sorry. Here is the scary part. The attackers reached a database holding the passwords and secrets customers had shared with the helpdesk. Ivanti says the attack was automated with A I tooling, including at least a framework called ARTEX. Microsoft calls the campaign Storm thirty four twenty nine, and says it used an agentic offensive framework. Translation: a human gives the goal in plain language, and A I agents do much of the dirty work. With stolen app secrets, the intruders used Microsoft Graph to scan directories, search mailboxes and stay inside, no login screen and no multi factor check. One security firm saw an attacker search mailboxes for words like password, secret, V P N and A P I key. Very subtle. Not. Hundreds of customers reported attempted break ins, and Ivanti says a limited number of environments saw stolen credentials used. Good news: Ivanti found no zero day flaw, and ticket data was hit for only one customer. The advice is blunt: treat every shared credential as compromised, rotate it now, starting with email and identity systems, and block traffic from the platform. And there is still no date for when the service comes back. Helpdesk tickets, please wait in line. Want every detail and the list of what to rotate? Read the full story on itnewsainews dot xpigeon dot net!",
+ "article_path": "itnews/2026-12-24-2037-ivanti-itsm-attack.json"
+}
