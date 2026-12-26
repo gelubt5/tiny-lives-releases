@@ -1,0 +1,20 @@
+{
+ "title": "Congress Wants Your ID to Download Some AI Models: The TRACE Act Explained",
+ "yt_title": "Congress Wants Your ID to Download Some AI Models: The TRACE Act Explained",
+ "yt_description": "A bipartisan House bill, the TRACE Act, would make AI model hubs register users before they upload or download certain foreign-linked AI models, agents and tools, including fine-tuned and quantized copies. Downloaders would give name, country and verified contacts; uploaders a government ID. Platforms face fines of up to $50,000 per violation, and digital rights groups call it a Trojan Horse for Big AI.\n\nFull news: https://itnewsainews.xpigeon.net\n\nSources:\n- Biometric Update: https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models\n- Unite.AI: https://www.unite.ai/trace-act-ai-model-downloads/\n\nAnimated presenter, voice and visuals made with AI.\nMore tech & AI news: https://itnewsainews.xpigeon.net\n\n#AI #TRACEAct #OpenSourceAI #AIRegulation #TechNews",
+ "yt_tags": [
+  "TRACE Act",
+  "AI regulation",
+  "open source AI",
+  "AI models",
+  "Congress AI bill",
+  "Hugging Face",
+  "AI news",
+  "tech news",
+  "open weight models",
+  "privacy"
+ ],
+ "caption": "Congress wants an ID check before you download some AI models 🪪 The bipartisan TRACE Act would make model hubs register uploaders and downloaders of certain foreign-linked models, even quantized copies, with fines up to $50,000 per violation. Critics call it a Trojan Horse for Big AI. 🤖\nOn YouTube: {youtube}\nFull news: https://itnewsainews.xpigeon.net\n#AI #TRACEAct #OpenSourceAI #TechNews",
+ "script": "Welcome to IT News, AI News! Congress wants to see your ID before you download some AI models. It's called the TRACE Act, a bipartisan House bill introduced on December ninth. Behind it: Democrat Josh Gottheimer and Republican John Moolenaar, who chairs the House China committee. The target? AI models, agents and tools from so-called foreign entities of concern. And not just the originals. Fine-tuned, distilled, merged or quantized copies can count too. So if you shrink a big model to fit on your laptop, the bill may still treat it as covered. Model hubs would have to register you before any upload or download. Click, and show your papers! Downloaders hand over a name, country, affiliation, verified email and phone, plus payment info if there is any. Uploaders go further. Individuals show a government ID, and companies must name their real owners. Platforms must log every transfer: date, time, IP address and which model you grabbed. The data can't be sold, used for ads or used to train AI, and it must be deleted two years after your last login. Break the rules, and platforms face fines of up to fifty thousand dollars per violation. Lie on the form, and users risk up to ten thousand dollars per violation. Gottheimer says anyone can grab these tools today without leaving a trace. Hence the name, I guess! Digital rights group Fight for the Future calls it a Trojan Horse for Big AI, and launched a campaign against it. Critics warn it could chill open research, while determined bad actors just download from overseas. The bill now sits in committee. Would you show your ID to download a model? Read the full story on itnewsainews dot xpigeon dot net!",
+ "article_path": "itnews/2026-12-26-1137-trace-act-id-checks.json"
+}
