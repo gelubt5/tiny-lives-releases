@@ -1,0 +1,21 @@
+{
+ "title": "Google Stops Gemini From Helping Break Widely Used Encryption, but Defenders and Students Keep Access",
+ "yt_title": "Google Blocks Gemini From Cracking Encryption | Carbon & Neon Safeguards",
+ "yt_description": "Google DeepMind is rolling out new safeguards so Gemini won't help break widely used cryptography. The guardrails start on Gemini Carbon and Neon, while defensive security, education and math proofs stay allowed. Here's what's blocked, what's not, and why post-quantum encryption is suddenly urgent.\n\nFull news: https://itnewsainews.xpigeon.net\n\nSources:\n- Google DeepMind: https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/\n- Unite.AI: https://www.unite.ai/google-deepmind-starts-limiting-gemini-help-for-cryptographic-attacks/\n\nAnimated presenter, voice and visuals made with AI.\nMore tech & AI news: https://itnewsainews.xpigeon.net\n\n#Gemini #Google #Cybersecurity #Encryption #AINews #TechNews",
+ "yt_tags": [
+  "Google",
+  "Gemini",
+  "Gemini Carbon",
+  "Gemini Neon",
+  "DeepMind",
+  "encryption",
+  "cryptography",
+  "post-quantum",
+  "cybersecurity",
+  "AI news",
+  "tech news"
+ ],
+ "caption": "Google just told Gemini: no more code cracking! 🔐 New safeguards on Gemini Carbon and Neon block help with breaking widely used encryption, while defenders, students and math proofs keep full access. 🤖\n\nOn YouTube: {youtube}\nFull news: https://itnewsainews.xpigeon.net\n\n#Gemini #Cybersecurity #Encryption #AINews",
+ "script": "Welcome to IT News, AI News! Google just told Gemini: no more code breaking! Google DeepMind is rolling out new safeguards that stop Gemini from helping to break widely used cryptography. The guardrails start on its newest models, Gemini Carbon and Gemini Neon. Why now? Google says recent progress shows some common encryption is not as secure as people thought. The danger? Attackers armed with AI, or one day, a quantum computer. On December second, the NSA, CISA and the White House cyber office urged everyone to move faster to post-quantum encryption. Google and seven other AI labs and internet companies backed that call, and Google moved its own switch target to twenty twenty-nine. So what gets blocked? Requests to crack widely used encryption, or to weaken the math that keeps it hard to break. What stays allowed? Defensive work, like porting code to post-quantum crypto, and security reviews. Students are safe too. Textbook cryptography, and checking math proofs, still work fine. Google even points to a project where Gemini agents helped verify Signal's protocol code, with over six million lines of Lean. Vetted security teams can still get special cyber versions of Carbon and Neon through the Fairwind program. Google admits these filters can sometimes refuse harmless questions, and says it is working to cut those false alarms. It will also update its prohibited use policy, so weakening encryption sits right next to cyberattacks and weapons misuse. Bottom line: Gemini will still teach you about locks. It just won't pick them. Sorry, hackers! Read the full story on itnewsainews dot xpigeon dot net, and subscribe for more tech news!",
+ "article_path": "itnews/2026-12-27-2037-gemini-crypto-guard.json"
+}
