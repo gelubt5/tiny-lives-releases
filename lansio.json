@@ -1,0 +1,21 @@
+{
+ "title": "AI-Assisted Hackers Hit Accounts Linked to 50+ Chinese Payment Firms on Christmas Eve",
+ "yt_title": "AI Hackers Hit 50+ Chinese Payment Firms on Christmas Eve | IT News AI News",
+ "yt_description": "On Christmas Eve, hackers using AI tools broke into companies' ERP and office systems in China, changed the code and sent fake payment orders straight to the banks. Settlement accounts linked to more than 50 third-party payment firms were hit, Caixin reports, and one company reportedly lost several million yuan. Kingdee and Yonyou told customers to pause direct bank payments.\n\nFull news: https://itnewsainews.xpigeon.net\n\nSources:\n- Business Standard (Bloomberg): https://www.business-standard.com/world-news/ai-driven-cyberattacks-hit-china-s-payment-firms-on-christmas-eve-126122700172_1.html\n- ChainCatcher (citing Caixin): https://chaincatcher.com/en/article/2315631\n\nAnimated presenter, voice and visuals made with AI.\nMore tech & AI news: https://itnewsainews.xpigeon.net\n\n#AI #CyberSecurity #China #Hacking #TechNews",
+ "yt_tags": [
+  "AI news",
+  "cybersecurity",
+  "China",
+  "AI hacking",
+  "Kingdee",
+  "Yonyou",
+  "ERP",
+  "payment fraud",
+  "Caixin",
+  "tech news",
+  "IT News AI News"
+ ],
+ "caption": "Hackers using AI tools hit settlement accounts linked to 50+ Chinese payment firms on Christmas Eve 🎄💻 They broke into company ERP systems and sent fake payment orders to banks; one firm reportedly lost several million yuan. Kingdee and Yonyou told customers to pause direct bank payments.\n\nOn YouTube: {youtube}\nFull news: https://itnewsainews.xpigeon.net\n\n#AI #CyberSecurity #China #TechNews",
+ "script": "Welcome to IT News, AI News! While most of us were wrapping presents on Christmas Eve, hackers with AI tools were busy wrapping up bank transfers in China. According to the Chinese business outlet Caixin, settlement accounts linked to more than fifty third-party payment companies were hit. The latest wave struck on the night of December twenty-fourth. Ho, ho, hacked! So how did it work? The attackers found holes in company software and slipped right inside. They broke into enterprise resource planning systems, the big business software that runs money and paperwork, plus office automation tools. Then they changed the code and sent fake payment orders straight to the banks. To the bank, they looked like normal instructions. Most of the victims used business software from two big Chinese vendors, Kingdee and Yonyou. How much money is gone? Reports say single company accounts lost hundreds of thousands of yuan, and one company lost several million. In one case, the open door was a payment link run by a Shanghai agent, a so-called fourth-party company. Yes, now there is a fourth party. China UnionPay confirmed that interface was breached, but said this direct bank channel does not run through its own network. On Christmas Day, Kingdee and Yonyou sent urgent warnings to customers. Kingdee even said: pause direct bank-connected payments until extra checks are in place. Chinese banks also told business clients to add extra approval steps for online transfers, after a warning attributed to the People's Bank of China. The bigger picture? Caixin says these are the first reported cases in mainland China of a global wave of AI-assisted attacks on finance that began in late September. That wave has reportedly hit Europe, the US, Japan, South Korea, Australia, Latin America and Hong Kong. Still unknown: which AI tools were used, and who is behind it. The lesson for every company? Patch fast, and never let one click move the money. Read the full story on itnewsainews dot xpigeon dot net, and subscribe for more tech news!",
+ "article_path": "itnews/2026-12-27-1137-china-payment-ai-hack.json"
+}
