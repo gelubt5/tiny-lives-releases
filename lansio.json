@@ -1,0 +1,20 @@
+{
+ "title": "Orlando Health Blames AI Hacking Tool ARTEX for Week-Long Outage Across Its Hospitals",
+ "yt_title": "AI Hacking Tool ARTEX Knocks Orlando Health Offline: Epic Down, Staff on Pen and Paper",
+ "yt_description": "Orlando Health, with 28 hospitals and 15 standalone ERs, took select IT systems and its Epic health records offline on December 20 and says the attack came from ARTEX, an open-source AI-powered penetration testing tool. On December 26 it said it believes the attack is contained, but recovery could take days to weeks.\n\nFull news: https://itnewsainews.xpigeon.net\n\nSources:\n- BleepingComputer: https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/\n- WESH: https://www.wesh.com/article/orlando-health-cyberattack-contained-system-restoration/74796422\n- Spectrum News 13: https://spectrumlocalnews.com/orlando/news/2026/12/25/orlando-health-confirms-it-defended-against-cyberattack\n- FOX 35 Orlando: https://fox35orlando.com/news/orlando-health-cyberattack-disrupts-care-patient-claims-lawsuits-allege-data-theft\n- Chief Healthcare Executive: https://www.chiefhealthcareexecutive.com/view/orlando-health-wrestles-with-cyberattack\n\nAnimated presenter, voice and visuals made with AI.\n\n#AINews #Cybersecurity #ARTEX #OrlandoHealth #TechNews",
+ "yt_tags": [
+  "Orlando Health",
+  "ARTEX",
+  "AI hacking tool",
+  "cyberattack",
+  "hospital cyberattack",
+  "Epic outage",
+  "cybersecurity news",
+  "AI news",
+  "tech news",
+  "healthcare security"
+ ],
+ "caption": "Orlando Health says an AI-powered hacking tool called ARTEX forced it to take IT systems and its Epic health records offline, sending staff back to pen and paper. 🏥 The attack is now believed to be contained, but full recovery could take days to weeks. 🔐\n\nOn YouTube: {youtube}\nFull news: https://itnewsainews.xpigeon.net\n\n#AINews #Cybersecurity #ARTEX #TechNews",
+ "script": "Welcome to IT News, AI News! A hospital giant just got hit by an AI hacking tool called ARTEX. The victim is Orlando Health: twenty-eight hospitals, fifteen standalone emergency rooms and hundreds of clinics. On the evening of December twentieth, it pulled the plug on select IT systems to protect patients and staff. That included the Epic electronic health records. So doctors and nurses went old school: pen and paper! So what is ARTEX? It's an AI-powered penetration testing framework, released as open source in July. It uses AI agents to automate the whole attack: find a weak spot, break in, grab more power, then steal data. Security teams use tools like this to find holes before the bad guys do. The problem? Bad guys can download it too. In November, the FBI warned that several hacker groups were already using ARTEX against government, health care, tech, defense and finance. For patients, the MyChart app came back only partly. No appointment booking, no bill paying, no prescription refills. The good news: all of Orlando Health's emergency rooms in Florida stayed open. On December twenty-sixth, the health system said it believes the attack is contained. Now outside consultants must give the network a clean bill of health. Yes, even computers need a checkup! Only then can it plan the restore with vendors like Epic. There's no timeline yet, and recovery could take days to weeks. Meanwhile, three proposed class action lawsuits have been filed. Two say an extortion gang claimed it stole data. Orlando Health has not confirmed any data theft, and it hasn't said how the attackers got in. The lesson: AI makes attacks faster. So patch fast, keep offline backups, and practice working on paper. Read the full story on itnewsainews dot xpigeon dot net, and subscribe for more AI news!",
+ "article_path": "itnews/2026-12-28-1137-orlando-artex.json"
+}
