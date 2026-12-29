@@ -1,0 +1,20 @@
+{
+ "title": "Anthropic Pulls Hidden 'Umber Finch' Scanner From Claude Desktop After Spyware Backlash",
+ "yt_title": "Anthropic Pulls Hidden 'Umber Finch' Scanner From Claude Desktop After Spyware Backlash",
+ "yt_description": "Anthropic has removed a hidden, encrypted device scanner code-named \"Umber Finch\" from the Claude desktop app. In offline tests, developers found it could run 153 system queries and build a 136-field report: hardware, usernames, antivirus, open ports, proxy settings and a 5-second count of keyboard and mouse inputs. Anthropic's Addy Osmani says it was a test against account farms and resellers, never read chats, and has been turned off. Version 20.3155.2 no longer includes it.\n\nFull news: https://itnewsainews.xpigeon.net\n\nSources:\n- Android Authority: https://www.androidauthority.com/claude-desktop-hidden-device-scanner-removed-3750308/\n- BleepingComputer: https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/\n- Archyde: https://www.archyde.com/anthropic-removed-hidden-umber-finch-scanner-claude-desktop-app/\n\nAnimated presenter, voice and visuals made with AI.\nMore tech & AI news: https://itnewsainews.xpigeon.net\n\n#Anthropic #Claude #Privacy #Cybersecurity #AINews #TechNews",
+ "yt_tags": [
+  "Anthropic",
+  "Claude",
+  "Claude Desktop",
+  "Umber Finch",
+  "spyware",
+  "privacy",
+  "cybersecurity",
+  "AI news",
+  "tech news",
+  "Addy Osmani"
+ ],
+ "caption": "Anthropic just pulled a hidden scanner called \"Umber Finch\" out of the Claude desktop app 🕵️ Developers found it could collect hardware details, usernames, antivirus info, open ports and even a 5-second count of your keyboard and mouse inputs. Anthropic says it was a test against account farms that never read chats, and it's now turned off. 🐦\nOn YouTube: {youtube}\nFull news: https://itnewsainews.xpigeon.net\n#Anthropic #Claude #Privacy #AINews",
+ "script": "Welcome to IT News, AI News! Anthropic just pulled a hidden scanner out of its Claude desktop app, and people are not happy. The secret tool had a code name: Umber Finch. Yes, like a little bird. A very nosy little bird. It shipped inside the Claude app as an encrypted file, so nobody could simply peek inside. Shortly after you signed in, Anthropic's servers could send the key, and the tool ran a quiet device check in the background. Developers behind LiteLoader C C, an unofficial Claude plugin project, cracked it open on an offline Windows machine. In that test, it fired one hundred fifty three system queries, and built a report with one hundred thirty six fields. We're talking CPU, GPU and motherboard details, usernames, antivirus software, open network ports and proxy settings. It even counted keyboard and mouse inputs for five seconds. Not which keys you pressed, just how many. Anthropic's Addy Osmani said it was a test to catch account farms, and people reselling Claude access. He said it did not read your chats, and that the test has been turned off. Reports say the test ran from December fifteenth to the twenty seventh, on fewer than one in ten consumer desktop accounts. Critics did not hold back. Some called it spyware, and one cryptography researcher told people to uninstall Claude. The good news: the newest desktop build no longer includes Umber Finch, on Windows or on Mac. Still open: how users were picked, how long the data is kept, and whether it ever led to account bans. Osmani said Anthropic will share more if the tool becomes part of its abuse prevention. So, the bird might fly back. Read the full story on itnewsainews dot xpigeon dot net, and go update your Claude app! See you next time!",
+ "article_path": "itnews/2026-12-29-1137-claude-umber-finch.json"
+}
