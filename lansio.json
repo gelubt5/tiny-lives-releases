@@ -1,0 +1,20 @@
+{
+ "title": "Hackers Stole Code From Two Gemini AI Models Over Christmas, Google Says",
+ "yt_title": "Google Hacked Over Christmas: Code From Two Gemini AI Models Stolen!",
+ "yt_description": "Google says an unknown attacker broke into a Gemini cloud testing environment on December 24 and 25 and copied code from versions of Gemini 4 Hydrogen and Gemini 4 Carbon, using a flaw involving an employee credential. Google says no customer, user or training data was accessed, but it hasn't said whether model weights were taken.\n\nFull news: https://itnewsainews.xpigeon.net\n\nSources:\n- The Hacker News: https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html\n- The Next Web: https://thenextweb.com/news/google-gemini-4-code-stolen-hydrogen-carbon-breach\n- Quartz: https://qz.com/google-hacker-stole-gemini-ai-model-code-122926\n\nAnimated presenter, voice and visuals made with AI.\nMore tech & AI news: https://itnewsainews.xpigeon.net\n\n#Google #Gemini #Cybersecurity #AINews #TechNews",
+ "yt_tags": [
+  "Google",
+  "Gemini",
+  "Gemini 4 Carbon",
+  "Gemini 4 Hydrogen",
+  "Google hack",
+  "AI security",
+  "cybersecurity",
+  "data breach",
+  "AI news",
+  "tech news"
+ ],
+ "caption": "Google says hackers copied code from two Gemini AI models, Gemini 4 Hydrogen and Gemini 4 Carbon, from a cloud testing environment over Christmas, using a flaw involving an employee credential. Google says no customer or user data was touched, but the big question remains: were the model weights taken? 🎄🔓\n\nOn YouTube: {youtube}\nFull news: https://itnewsainews.xpigeon.net\n\n#Google #Gemini #Cybersecurity #AINews",
+ "script": "Welcome to IT News, AI News! Santa wasn't the only one sneaking in over Christmas. Google just got robbed! On Tuesday, Google said an unknown attacker broke into one of its systems on December twenty-fourth and twenty-fifth. The target? A standalone cloud testing environment, where Google runs its Gemini models. The way in: a vulnerability involving an employee credential. Google hasn't explained exactly what that means. And the loot: copies of code from versions of two models, Gemini four Hydrogen and Gemini four Carbon. Quick refresher. Hydrogen is the faster, cheaper model from November, already replaced by Helium on December eighteenth. Carbon is the bigger sibling, opened to paying developers in November. Now the big question: were the model weights taken too? Weights are the numbers a model learns. With them, you could run a copy. Google only talks about copies of code, and doesn't say. So for now, nobody outside Google knows. The good news: Google says there are no signs of model tampering, and no insider involvement. It found no access to customer, user, or training data, and no sign that other models, even unreleased ones, were touched. Google has blocked the attacker, is working with law enforcement, and Alphabet reported the incident to the S E C. So who did it? No names. Google won't say whether a hacking group or a government is behind it. But Google says this is part of a wider wave of attempts to copy, distill, or steal AI models, at Google and at other AI companies. Its security chiefs say beating these attackers requires collective defense. Translation: AI labs, lock your doors! Want every detail? Read the full story on itnewsainews dot xpigeon dot net. See you next time!",
+ "article_path": "itnews/2026-12-29-2037-gemini-code-theft.json"
+}
