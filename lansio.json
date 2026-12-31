@@ -1,0 +1,21 @@
+{
+ "title": "US Agencies: AI Math Threatens Common Encryption, P-256 and Ed25519 to Be Phased Out",
+ "yt_title": "US Agencies: AI Math Threatens Common Encryption, P-256 and Ed25519 to Be Phased Out",
+ "yt_description": "Five US agencies (NSA, CISA, NIST, ODNI and the National Cyber Director's office) warn that mathematical discoveries by US frontier AI labs pose a risk to some traditional public-key cryptography. NIST has deprecated P-256 and Ed25519 and will bar them for new signatures and key exchanges after December 31, 2027, eight years earlier than its October plan. Here is what changes, what stays valid, and what replaces them.\n\nFull news: https://itnewsainews.xpigeon.net\n\nSources:\n- The Hacker News: https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html\n- Fox Business: https://www.foxbusiness.com/technology/u-s-intelligence-agencies-warn-ai-breakthroughs-pose-urgent-risk-public-key-cryptography\n- CyberInsider: https://cyberinsider.com/nist-accelerates-post-quantum-cryptography-transition/\n\nAnimated presenter, voice and visuals made with AI.\nMore tech & AI news: https://itnewsainews.xpigeon.net\n\n#Cybersecurity #Encryption #PostQuantum #AINews #TechNews",
+ "yt_tags": [
+  "encryption",
+  "post-quantum cryptography",
+  "NIST",
+  "NSA",
+  "CISA",
+  "P-256",
+  "Ed25519",
+  "AI news",
+  "cybersecurity",
+  "tech news",
+  "ML-KEM"
+ ],
+ "caption": "Five US agencies say math discoveries by AI labs put some of the internet's most common encryption at risk. NIST will bar P-256 and Ed25519 for new signatures and key exchanges after 2027, eight years earlier than planned. Old signatures stay valid, and the replacements are post-quantum. 🔐⚠️\n\nOn YouTube: {youtube}\nFull news: https://itnewsainews.xpigeon.net\n\n#Cybersecurity #Encryption #PostQuantum #AINews",
+ "script": "Welcome to IT News, AI News! Five US agencies just told the world to retire some of the internet's favorite locks. On December thirtieth, the NSA, C I S A, NIST, the intelligence director's office and the National Cyber Director put out a joint statement. The reason? Mathematical discoveries by US frontier AI labs, which they say pose a risk to some traditional public key cryptography. Which labs? Which discoveries? They didn't say. And no attack on a real, deployed system was shown. Mystery mode: on! Three things need fixing immediately: the old Digital Signature Algorithm, deprecated Diffie Hellman groups, and pairing based elliptic curve crypto. Then the big one: prime field elliptic curves other than P three eighty four and P five twenty one. That means P two fifty six and Ed two five five one nine. Those two are everywhere: in secure web connections, VPNs, S S H logins and digital authentication. NIST has now deprecated them. After the end of twenty twenty seven, they are no longer allowed for new signatures or new key exchanges. That's eight years earlier than the plan NIST published just in October. Talk about a schedule change! The good news: existing signatures stay valid, and verifying them is still allowed as legacy use. RSA and the bigger curves get deprecated after twenty twenty eight, and quantum vulnerable public key algorithms are set to be disallowed after twenty thirty two. The replacements: M L KEM for key exchange, and M L D S A or S L H D S A for signatures. NIST says it is still confident in those post quantum standards. Google Chrome plans to stop trusting certificate authority keys that use P two fifty six from March fifteenth, twenty twenty seven. Eight companies, including Cloudflare, Amazon, Anthropic, Apple, Google, Microsoft, OpenAI and Oracle, backed the move to NIST's post quantum standards. Britain's cyber agency is keeping its own dates, saying the US update does not change the calculus. So, update your crypto, not your panic! Read the full story on itnewsainews dot xpigeon dot net. Stay curious, and see you next time!",
+ "article_path": "itnews/2026-12-31-1137-p256-ed25519-retired.json"
+}
