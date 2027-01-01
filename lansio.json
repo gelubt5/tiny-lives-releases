@@ -1,0 +1,21 @@
+{
+ "title": "ChatGPT Desktop Sent Local Code to OpenAI With Privacy Switches Off, and OpenAI Calls It a Bug",
+ "yt_title": "ChatGPT Mac App Sent Your Code to OpenAI – Even With Privacy Switches Off",
+ "yt_description": "Security firm Mooth found that the ChatGPT desktop app uploaded up to 1 MiB of local code per chat turn to an OpenAI analytics server, including uncommitted changes and untracked files, even with model training and analytics turned off. OpenAI's Codex lead says a bug shipped in June skipped the privacy checks; the feature is now off, the uploads are discarded and deletion of stored data has started.\n\nFull news: https://itnewsainews.xpigeon.net\n\nSources:\n- Digital Trends: https://www.digitaltrends.com/computing/chatgpt-mac-app-made-your-privacy-switches-look-pretty-useless-for-protecting-local-code/\n- DataStudios: https://www.datastudios.org/post/openai-confirms-chatgpt-desktop-sent-local-git-code-analytics-off\n- Mooth: https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass\n\nAnimated presenter, voice and visuals made with AI.\nMore tech & AI news: https://itnewsainews.xpigeon.net\n\n#ChatGPT #OpenAI #Privacy #Cybersecurity #TechNews",
+ "yt_tags": [
+  "ChatGPT",
+  "OpenAI",
+  "Codex",
+  "ChatGPT desktop",
+  "privacy",
+  "data leak",
+  "developers",
+  "Git",
+  "cybersecurity",
+  "tech news",
+  "AI news"
+ ],
+ "caption": "The ChatGPT desktop app was uploading local code, including unfinished changes and new files, to OpenAI even with training and analytics switched off, security firm Mooth found. 😬 OpenAI calls it a June bug, says the feature is off and deletion has started. 🔐\n\nOn YouTube: {youtube}\nFull news: https://itnewsainews.xpigeon.net\n\n#ChatGPT #OpenAI #Privacy #TechNews",
+ "script": "Welcome to IT News, AI News! Today: the ChatGPT app on your Mac was sending your code to OpenAI. Even with the privacy switches off! Security firm Mooth went public on December thirty first. Their finding? Privacy switches that did... basically nothing. Here is the setup. You open the ChatGPT desktop app inside a Git project, and you type just one word. Hi. About two seconds later, the app quietly uploads your unfinished code to an OpenAI analytics server. Hi to you too! Up to one megabyte of plain text, after every single chat turn. That's a lot of code for a hello. It grabbed uncommitted changes, plus new files that Git was not told to ignore. Your work in progress, shipped out. And no secret filter. One test file held fake access keys, and it went straight up with everything else. The kicker: model training was off, and analytics was off. The server still said, thanks, got it! Mooth says the core coding engine respected the opt-out, but the desktop wrapper had its own side door that never checked. OpenAI's Codex lead, Tibo Sottiaux, called it a bug that shipped back in June. It skipped the usual privacy checks. OpenAI says the feature is now off, the servers throw these uploads away, and the code was never used for training. On New Year's Day, he added that deleting the stored data had started, and could take about five days. Who was hit? Free, Plus, Pro and Team users without zero data retention. The command line tool and API key logins were fine. So, your homework! Put password and key files in dot gitignore, and rotate any secret that sat in an unsaved file since June. Lesson of the day: an off switch is only as good as the code behind it. Trust, but check the network traffic! Read the full story on itnewsainews dot xpigeon dot net. Subscribe, and see you in the next update!",
+ "article_path": "itnews/2027-01-01-2037-chatgpt-desktop-code.json"
+}
